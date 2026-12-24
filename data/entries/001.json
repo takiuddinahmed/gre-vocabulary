@@ -1,0 +1,1380 @@
+[
+  {
+    "word": "affable",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "friendly and easy to talk to"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "having a warm, relaxed manner that makes strangers feel at ease"
+      }
+    ],
+    "examples": [
+      "Although the senator was [[affable]] in public, her aides described a demanding and [[impetuous]] employer.",
+      "The professor's [[affable]] manner concealed a rigorous mind that could [[refute]] a weak argument in seconds.",
+      "Critics mistook the novelist's [[affable]] tone for a lack of seriousness, overlooking the [[bleak]] vision beneath it.",
+      "Although colleagues remembered the physicist as [[affable]], always ready with a joke or an invitation to lunch, his private letters reveal a man who resented their company and longed for solitude.",
+      "The biography corrects the common view of the general as cold and remote: among his own soldiers, it shows, he was so [[affable]] that recruits often forgot his rank.",
+      "Because the chairwoman's [[affable]] style put witnesses at ease, they tended to disclose far more than they had intended, a result that a harsher questioner would never have achieved."
+    ],
+    "synonyms": [
+      "genial",
+      "amiable",
+      "cordial"
+    ]
+  },
+  {
+    "word": "altruism",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "caring about other people more than yourself"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "unselfish concern for the welfare of others, shown through action"
+      },
+      {
+        "partOfSpeech": "noun",
+        "text": "(biology) behavior by an animal that helps others at a cost to itself"
+      }
+    ],
+    "examples": [
+      "Skeptics argue that apparent [[altruism]] often hides a [[pragmatic]] wish for social approval.",
+      "The biologist proposed that [[altruism]] among bees is no [[anomaly]], because it protects genes that the whole colony shares.",
+      "Her donation was an act of genuine [[altruism]], for she made it anonymously and sought no tax benefit.",
+      "Evolutionary theory once seemed unable to account for [[altruism]], since an animal that risks its life for others would appear less likely to survive and pass on its own traits.",
+      "The philanthropist's gifts, far from being the product of pure [[altruism]], were timed so that each announcement drew attention away from yet another scandal in his factories.",
+      "While cynics insist that every generous act conceals a selfish motive, the study's authors contend that [[altruism]] is genuine, noting that subjects gave freely even when no one could learn of their gifts."
+    ],
+    "synonyms": [
+      "selflessness",
+      "generosity",
+      "benevolence"
+    ]
+  },
+  {
+    "word": "banish",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to send someone away and not let them come back"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to expel a person from a country or place by official order"
+      },
+      {
+        "partOfSpeech": "verb",
+        "text": "to drive a thought, feeling, or practice out completely"
+      }
+    ],
+    "examples": [
+      "The emperor chose to [[banish]] the [[erudite]] poet, whose satire had embarrassed the court.",
+      "No amount of evidence could [[banish]] the public's doubts once the agency had begun to [[equivocate]].",
+      "The new editor [[banished|banish]] [[trite]] metaphors from the magazine, insisting on plain and exact prose.",
+      "Although the new regime claimed to welcome debate, it moved quickly to [[banish]] its most effective critics, sending them to distant provinces where their speeches would find no audience.",
+      "The physicist hoped to [[banish]] chance from the theory altogether, yet each refinement of his equations only confirmed that uncertainty was a basic feature of nature.",
+      "Modernist architects sought to [[banish]] ornament from their buildings, convinced that decoration of any kind was dishonest, but their successors have eagerly restored what they removed."
+    ],
+    "synonyms": [
+      "exile",
+      "expel",
+      "deport"
+    ]
+  },
+  {
+    "word": "benign",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "not harmful"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "gentle and kindly in character or effect"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "(medicine) not cancerous and not a danger to life"
+      }
+    ],
+    "examples": [
+      "What the company presented as a [[benign]] change in policy proved [[deleterious]] to its oldest employees.",
+      "The physician explained in [[lucid]] terms that the growth was [[benign]] and required no surgery.",
+      "Historians no longer accept the image of the governor as a [[benign]] ruler, given the harsh laws that he signed.",
+      "Many bacteria long regarded as dangerous are in fact [[benign]], and some are even essential, so that indiscriminate use of antibiotics may harm the very patients it is meant to protect.",
+      "The author warns against treating neglect as a [[benign]] form of policy: a government that merely ignores a failing school, she argues, does as much damage as one that closes it.",
+      "Under the ruler's apparently [[benign]] smile, courtiers learned to detect signs of anger, for he was never more dangerous than when he seemed most pleased."
+    ],
+    "synonyms": [
+      "harmless",
+      "gentle",
+      "kindly"
+    ]
+  },
+  {
+    "word": "bleak",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "without hope, or cold and empty"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "offering little reason for optimism"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "(of a place) bare, exposed, and cheerless"
+      }
+    ],
+    "examples": [
+      "The report's [[bleak]] forecast did little to shake the [[apathy]] of voters.",
+      "Settlers on the [[bleak]] northern plain lived [[austere]] lives, with few comforts and long winters.",
+      "Though the plot is [[bleak]], the author's dry humor prevents the novel from sinking into despair.",
+      "The economist's outlook is not uniformly [[bleak]]: although she expects wages to fall for several years, she identifies a number of industries in which workers are likely to prosper.",
+      "Readers who know only the poet's cheerful early verse will be startled by this late collection, whose [[bleak]] landscapes, empty of people and even of birds, reflect his growing isolation.",
+      "So [[bleak]] were the colony's prospects after the second failed harvest that its leaders debated not how to expand the settlement but how to abandon it with the fewest deaths."
+    ],
+    "synonyms": [
+      "grim",
+      "dismal",
+      "desolate"
+    ]
+  },
+  {
+    "word": "candid",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "honest and direct"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "expressing opinions openly, even when the truth is uncomfortable"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "(of a photograph) taken without the subject posing or knowing"
+      }
+    ],
+    "examples": [
+      "In a [[candid]] interview, the chemist [[conceded|concede]] that her early results had been misread.",
+      "The memoir is so [[candid]] about the author's failures that its few evasions seem all the more striking.",
+      "Diplomats rarely give [[candid]] assessments in public, preferring to [[equivocate]] until an agreement is signed.",
+      "Politicians' memoirs are rarely [[candid]], since their authors usually hope to defend past decisions, but this one admits so many errors that it reads more like a confession than a defense.",
+      "The committee had expected the engineer to protect her employer; instead, she was remarkably [[candid]], describing in detail the warnings that managers had received and chosen to ignore.",
+      "Because patients seldom give [[candid]] answers about their own drinking, preferring to report what they think a doctor wants to hear, researchers must rely on more objective measures."
+    ],
+    "synonyms": [
+      "frank",
+      "open",
+      "forthright"
+    ]
+  },
+  {
+    "word": "cogent",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "clear and convincing"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "(of an argument) logically sound and persuasive because it is well organized"
+      }
+    ],
+    "examples": [
+      "The lawyer's [[cogent]] summary made a tangled dispute seem [[lucid]] to the jury.",
+      "No critic has yet offered a [[cogent]] reason to reject the theory, although many dislike its implications.",
+      "The essay is passionate but not [[cogent]], since its main claim rests on a [[facile]] comparison.",
+      "Although the attorney spoke with great passion, her argument was less [[cogent]] than it first appeared, for it depended on a ruling that a higher court had already overturned.",
+      "What makes the book so [[cogent]] is not the novelty of its evidence, most of which is familiar to specialists, but the logical care with which each claim is built upon the last.",
+      "The minister dismissed the protesters as uninformed, yet their petition set out a more [[cogent]] case against the dam, supported by data and careful reasoning, than his own department had offered for it."
+    ],
+    "synonyms": [
+      "compelling",
+      "convincing",
+      "persuasive"
+    ]
+  },
+  {
+    "word": "cumbersome",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "heavy, large, or slow, and so hard to use"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "difficult to carry or manage because of size or weight"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "slow and inefficient because of too much complexity"
+      }
+    ],
+    "examples": [
+      "Reformers hoped to replace the [[cumbersome]] approval process, which required signatures from nine departments.",
+      "Early portable computers were so [[cumbersome]] that few travelers thought them worth the effort.",
+      "The translator avoided [[cumbersome]] phrases, producing a version more [[lucid]] than the original.",
+      "The software was designed to simplify hospital records, but nurses found it so [[cumbersome]], with a dozen screens to complete for each patient, that many quietly returned to paper.",
+      "Medieval armor was less [[cumbersome]] than is popularly supposed: a trained knight, recent experiments show, could run, climb a ladder, and mount a horse without assistance.",
+      "Because amending the constitution is a [[cumbersome]] process that demands approval from every region, reformers have generally sought to change how courts interpret the text rather than the text itself."
+    ],
+    "synonyms": [
+      "unwieldy",
+      "awkward",
+      "clumsy"
+    ]
+  },
+  {
+    "word": "debunk",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to show that something is not true"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to expose a popular belief or claim as false or exaggerated"
+      }
+    ],
+    "examples": [
+      "The historian set out to [[debunk]] the legend that the city had been founded by exiled princes.",
+      "Although scientists [[debunked|debunk]] the study within weeks, its [[deleterious]] influence on public health lasted for years.",
+      "It is easier to [[debunk]] a single myth than to correct the habits of mind that make myths attractive.",
+      "Far from seeking to [[debunk]] traditional medicine, as her critics charge, the anthropologist wishes to identify which of its remedies are effective and to explain why they work.",
+      "Although historians have repeatedly [[debunked|debunk]] the story that medieval scholars believed the earth to be flat, it survives in textbooks because it offers a satisfying contrast with modern enlightenment.",
+      "The skeptic had made a career of [[debunking|debunk]] claims of supernatural powers, so audiences were astonished when he declined to dismiss the healer and called for further study instead."
+    ],
+    "synonyms": [
+      "discredit",
+      "disprove",
+      "expose"
+    ]
+  },
+  {
+    "word": "diligent",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "hard-working and careful"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "showing steady, conscientious effort in work or duties"
+      }
+    ],
+    "examples": [
+      "Years of [[diligent]] research allowed the archivist to [[refute]] a claim that scholars had long accepted.",
+      "The committee praised the auditor as [[diligent]], noting her [[meticulous]] review of every invoice.",
+      "Talent without [[diligent]] practice rarely produces a musician of lasting importance.",
+      "Though never regarded as brilliant by her teachers, the botanist was so [[diligent]] in recording what she saw that her notebooks have outlasted the grand theories of her more celebrated rivals.",
+      "The myth that the composer wrote without effort is contradicted by his manuscripts, which show him to have been a [[diligent]] craftsman who revised some passages more than twenty times.",
+      "Even the most [[diligent]] editor will overlook some errors in a manuscript of this length, but the sheer number of mistakes here suggests that no one read the text at all."
+    ],
+    "synonyms": [
+      "hardworking",
+      "conscientious",
+      "assiduous"
+    ]
+  },
+  {
+    "word": "elusive",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "hard to find, catch, or remember"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "difficult to define, describe, or achieve"
+      }
+    ],
+    "examples": [
+      "Even after decades of [[diligent]] searching, a cure for the disease remains [[elusive]].",
+      "The snow leopard is so [[elusive]] that biologists often study it only through hidden cameras.",
+      "The poem's meaning is [[elusive]] rather than absent, and it rewards readers who are patient with [[ambiguous]] lines.",
+      "Consensus on the definition of intelligence has proved [[elusive]]: psychologists have measured it for more than a century, yet they still disagree about what, precisely, their tests are measuring.",
+      "The painter, who gave no interviews and destroyed most of his letters, has remained so [[elusive]] a figure that biographers are often reduced to guessing at the most basic facts of his life.",
+      "Although the particle's existence was predicted decades ago, it was so [[elusive]] that physicists needed the largest machine ever constructed merely to glimpse the traces it left behind."
+    ],
+    "synonyms": [
+      "evasive",
+      "slippery",
+      "intangible"
+    ]
+  },
+  {
+    "word": "fickle",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "often changing, so you cannot depend on it"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "likely to change loyalties, interests, or affections without good reason"
+      }
+    ],
+    "examples": [
+      "Fashion is so [[fickle]] that a designer celebrated in spring can be forgotten by autumn.",
+      "The general distrusted his [[fickle]] allies, who seemed ready to [[capitulate]] at the first defeat.",
+      "Investors learned how [[fickle]] the market was when a single rumor erased a year of gains.",
+      "Because public opinion is [[fickle]], praising a leader one month and condemning the same policies the next, the prime minister argued that it was a poor guide to long-term decisions.",
+      "The playwright knew that critics could be [[fickle]], and so he was neither elated by their early enthusiasm nor surprised when they turned against his next three works.",
+      "Farmers in the region long ago adapted to a [[fickle]] climate, planting several different crops each year so that a sudden drought or flood would never destroy the entire harvest."
+    ],
+    "synonyms": [
+      "changeable",
+      "inconstant",
+      "capricious"
+    ]
+  },
+  {
+    "word": "futile",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "having no chance of success"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "producing no useful result, and so pointless"
+      }
+    ],
+    "examples": [
+      "Officials made a [[futile]] attempt to suppress the report, which had already reached the press.",
+      "Arguing with the chairman was [[futile]], for no evidence, however [[cogent]], could change his mind.",
+      "What looked like a [[futile]] experiment later gave physicists their first clue to the [[anomaly]].",
+      "Efforts to preserve a language by law alone are usually [[futile]], since no regulation can compel parents to speak to their children in a tongue they no longer find useful.",
+      "Although his contemporaries regarded the search for a sea route through the ice as [[futile]], pointing to the many ships already lost, the captain spent his entire fortune on one more attempt.",
+      "The debate over whether nature or upbringing shapes character is increasingly seen as [[futile]], for the two act together so closely that it makes little sense to ask which matters more."
+    ],
+    "synonyms": [
+      "pointless",
+      "useless",
+      "fruitless"
+    ]
+  },
+  {
+    "word": "impede",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to slow something down or block it"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to obstruct or delay progress or movement"
+      }
+    ],
+    "examples": [
+      "Excessive regulation can [[impede]] innovation, but too little can leave consumers unprotected.",
+      "The expedition was [[impeded|impede]] by [[cumbersome]] equipment that no one had tested in deep snow.",
+      "Fear of criticism [[impeded|impede]] the young painter far more than any lack of skill.",
+      "Although strong intellectual property laws are intended to encourage invention, some economists now contend that they [[impede]] it, because researchers must spend years negotiating for the right to build on earlier discoveries.",
+      "The absence of written records has not [[impeded|impede]] the study of the settlement as much as one would expect, for its buried tools and seeds reveal a great deal about daily life.",
+      "Far from [[impeding|impede]] her progress, the strict rules of the sonnet seemed to release the poet's imagination, and her free verse of the same period is timid by comparison."
+    ],
+    "synonyms": [
+      "hinder",
+      "obstruct",
+      "hamper"
+    ]
+  },
+  {
+    "word": "lethargic",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "very tired and without energy"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "slow to act or respond because of low energy or interest"
+      }
+    ],
+    "examples": [
+      "The heat left the hikers so [[lethargic]] that even a short climb seemed [[arduous]].",
+      "Economists blamed the [[lethargic]] recovery on households that preferred saving to spending.",
+      "Once [[lethargic]] and [[perfunctory]], the orchestra played with new vigor under its young conductor.",
+      "The agency, once known for the speed of its inspections, has become so [[lethargic]] that complaints about unsafe bridges now wait for months before anyone even reads them.",
+      "Since patients with the disorder are often [[lethargic]], sleeping up to sixteen hours a day, physicians long mistook it for depression, a confusion that delayed effective treatment.",
+      "Critics who find the film's first hour [[lethargic]] miss the director's purpose: its slow pace imitates the endless afternoons from which the young heroine is so desperate to escape."
+    ],
+    "synonyms": [
+      "sluggish",
+      "listless",
+      "torpid"
+    ]
+  },
+  {
+    "word": "lucid",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "clear and easy to understand"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "expressed in an orderly way that makes difficult ideas clear"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "able to think clearly, especially between periods of confusion"
+      }
+    ],
+    "examples": [
+      "Her [[lucid]] account of quantum theory won readers who had found other books impossibly dense.",
+      "In his [[lucid]] intervals, the patient recalled his childhood with surprising precision.",
+      "The judge's opinion was a model of [[lucid]] prose, leaving nothing [[ambiguous]] for later courts.",
+      "Philosophers are not always admired for their prose, but her essays are so [[lucid]] that readers with no training in the subject can follow even her most demanding arguments.",
+      "The guide is most [[lucid]] when it describes the machine's basic operation; when it turns to repairs, its instructions become so tangled that even experienced mechanics are left confused.",
+      "Although the illness gradually destroyed his memory, the old judge had [[lucid]] intervals in which he discussed difficult cases with all the clarity of his youth."
+    ],
+    "synonyms": [
+      "clear",
+      "intelligible",
+      "coherent"
+    ]
+  },
+  {
+    "word": "placid",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "calm and peaceful"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "not easily upset or excited"
+      }
+    ],
+    "examples": [
+      "The [[placid]] surface of the lake gave no sign of the strong currents below.",
+      "Colleagues admired her [[placid]] temperament, which contrasted with the director's [[impetuous]] decisions.",
+      "The town's [[placid]] appearance misled visitors, who knew nothing of its bitter political quarrels.",
+      "The village appeared so [[placid]] to summer visitors, with its quiet lanes and sleeping cats, that they were amazed to learn how fiercely its two leading families had fought over the harbor.",
+      "Unlike her brother, who raged at every unfavorable review, the pianist remained [[placid]], observing calmly that critics who disliked her this year had praised her the year before.",
+      "Beneath the [[placid]] tone of the diplomat's letters, in which even news of war is reported without alarm, scholars have discovered coded pleas for immediate military help."
+    ],
+    "synonyms": [
+      "calm",
+      "tranquil",
+      "serene"
+    ]
+  },
+  {
+    "word": "squander",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to waste money, time, or a chance"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to use something valuable in a careless or foolish way"
+      }
+    ],
+    "examples": [
+      "The heir [[squandered|squander]] in five years a fortune that his [[frugal]] grandparents had spent a lifetime building.",
+      "By delaying its response, the ministry [[squandered|squander]] the goodwill it had won during the crisis.",
+      "A team that [[squanders|squander]] an early lead often loses its confidence as well.",
+      "Having inherited a treasury filled by decades of careful rule, the young king [[squandered|squander]] it on palaces and festivals, so that his successor could not pay even the palace guards.",
+      "The director had a fine cast and an intriguing premise, but he [[squandered|squander]] both by filling the final act with explosions that leave no room for character or suspense.",
+      "Conservationists fear that the nation will [[squander]] its last opportunity to protect the forest, for once the proposed road is built, no later law will be able to undo the damage."
+    ],
+    "synonyms": [
+      "waste",
+      "fritter away",
+      "dissipate"
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "having more than one possible meaning"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "unclear because it can be understood in two or more ways"
+      }
+    ],
+    "examples": [
+      "The treaty's [[ambiguous]] wording allowed each side to claim victory.",
+      "Because the data were [[ambiguous]], the authors declined to draw any firm conclusion.",
+      "The film's ending is intentionally [[ambiguous]], and attempts to explain it often seem [[facile]].",
+      "The evidence that the drug prevents memory loss is [[ambiguous]] at best: two large trials found a modest benefit, two found none, and one suggested that it may even do harm.",
+      "Because the oracle's answers were [[ambiguous]], capable of being read as a promise or as a warning, its reputation survived even when events turned out badly for those who sought its advice.",
+      "Although the statute appears clear, its reference to \"reasonable notice\" is so [[ambiguous]] that courts in neighboring districts have reached opposite conclusions about what an employer must do."
+    ],
+    "synonyms": [
+      "unclear",
+      "equivocal",
+      "vague"
+    ]
+  },
+  {
+    "word": "ameliorate",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to make something bad better"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to improve a harmful or unsatisfactory condition"
+      }
+    ],
+    "examples": [
+      "The reforms were intended to [[ameliorate]] working conditions, yet many factories ignored them.",
+      "Planting trees can [[ameliorate]] the [[deleterious]] effects of heat in crowded cities.",
+      "A subsidy may [[ameliorate]] the shortage for a season without removing its underlying cause.",
+      "It would be a mistake to suppose that economic growth will by itself [[ameliorate]] inequality, for in several of the fastest-growing nations the gap between rich and poor has widened.",
+      "The new medicine does not cure the disease, but by [[ameliorating|ameliorate]] its most painful symptoms it allows many patients to return to work and to live almost normal lives.",
+      "Officials had hoped that wider roads would [[ameliorate]] the city's traffic; instead, the additional lanes attracted more drivers, and journeys soon took longer than before."
+    ],
+    "synonyms": [
+      "improve",
+      "better",
+      "alleviate"
+    ]
+  },
+  {
+    "word": "anomaly",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "something unusual that does not fit the pattern"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "a departure from what is normal, expected, or predicted by a rule"
+      }
+    ],
+    "examples": [
+      "A single [[anomaly]] in the planet's orbit led astronomers to suspect an unseen companion.",
+      "The warm winter was no [[anomaly]] but part of a trend that had lasted three decades.",
+      "Rather than ignore the [[anomalies|anomaly]], the [[meticulous]] researcher repeated the entire experiment.",
+      "For years the unusually early date of the pottery was dismissed as an [[anomaly]], the result of a faulty sample, but similar finds at four other sites have forced scholars to revise their chronology.",
+      "In an industry dominated by enormous corporations, the small family press is an [[anomaly]], surviving not by imitating its rivals but by publishing books that they consider unprofitable.",
+      "Scientists do not abandon a successful theory because of a single [[anomaly]]; only when many such results accumulate, and no adjustment can explain them, do they look for an alternative."
+    ],
+    "synonyms": [
+      "irregularity",
+      "aberration",
+      "oddity"
+    ]
+  },
+  {
+    "word": "apathy",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "a lack of interest or care"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "an absence of emotion or concern, especially about important matters"
+      }
+    ],
+    "examples": [
+      "Low turnout is often blamed on [[apathy]], but many citizens stay home because they feel powerless.",
+      "The teacher's greatest challenge was not hostility but [[apathy]], which no lesson seemed to disturb.",
+      "Years of broken promises had turned the workers' anger into [[apathy]].",
+      "The novelist feared censorship less than [[apathy]]: a banned book, she reasoned, at least proves that someone considers its ideas dangerous, whereas an ignored one might as well not exist.",
+      "Commentators who attribute low voter turnout to [[apathy]] overlook surveys showing that many of those who stay home follow politics closely but believe that neither party represents them.",
+      "Whereas the first famine provoked an outpouring of donations, the third was met with [[apathy]], as if the public had grown so accustomed to such images that they no longer caused distress."
+    ],
+    "synonyms": [
+      "indifference",
+      "unconcern",
+      "detachment"
+    ]
+  },
+  {
+    "word": "arduous",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "very difficult and tiring"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "requiring great effort over a long time"
+      }
+    ],
+    "examples": [
+      "The [[arduous]] task of translating the epic occupied the scholar for eleven years.",
+      "Only the most [[tenacious]] climbers completed the [[arduous]] route along the northern face.",
+      "Peace talks proved [[arduous]], since neither side would [[concede]] the smallest point.",
+      "The finished dictionary gives little hint of the [[arduous]] labor that produced it: for forty years, its editor sorted millions of paper slips by hand in an unheated shed.",
+      "Although the journey across the desert was [[arduous]], costing the lives of many animals and several merchants, the profits to be made from silk ensured that there were always volunteers.",
+      "Learning to read is so [[arduous]] for some children that they conclude they lack intelligence, when in fact their difficulty arises from a specific and treatable problem with processing sounds."
+    ],
+    "synonyms": [
+      "strenuous",
+      "grueling",
+      "demanding"
+    ]
+  },
+  {
+    "word": "austere",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "very plain and simple, without comfort or decoration"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "severe or strict in manner or appearance"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "marked by strict self-discipline and few pleasures"
+      }
+    ],
+    "examples": [
+      "The architect favored [[austere]] interiors, with bare walls and a single window in each room.",
+      "Monks in the valley followed an [[austere]] routine of prayer, labor, and silence.",
+      "Beneath the judge's [[austere]] manner, her clerks discovered an [[affable]] and generous mentor.",
+      "Visitors who expected the billionaire's home to be lavish were surprised by its [[austere]] rooms, which contained little more than a bed, a desk, and a single wooden chair.",
+      "The composer's late works are so [[austere]], stripped of melody and nearly of harmony, that even listeners who loved his lush early symphonies find little in them to enjoy.",
+      "Although the government's [[austere]] budget reduced the national debt, it did so at a heavy price, for the cuts to schools and clinics were felt mainly by those least able to bear them."
+    ],
+    "synonyms": [
+      "severe",
+      "spartan",
+      "stark"
+    ]
+  },
+  {
+    "word": "concede",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to admit that something is true, often when you do not want to"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to give up or yield something, such as a right, a point, or a contest"
+      }
+    ],
+    "examples": [
+      "Even his rivals [[concede]] that the composer changed the course of modern music.",
+      "The candidate refused to [[concede]] the election until every ballot had been counted.",
+      "The author [[concedes|concede]] a minor error but insists that her central argument remains [[cogent]].",
+      "Although the author [[concedes|concede]] that her sample was small, she insists that its results are too consistent to be explained by chance and calls for a larger study to confirm them.",
+      "The empire, weakened by a decade of war, was forced to [[concede]] trading rights that it had refused for generations, and its rivals soon demanded territory as well.",
+      "A skillful debater will often [[concede]] a minor point early, since doing so creates an impression of fairness that makes the audience more willing to accept the claims that matter."
+    ],
+    "synonyms": [
+      "admit",
+      "acknowledge",
+      "yield"
+    ]
+  },
+  {
+    "word": "copious",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "a lot of something"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "abundant in quantity or supply"
+      }
+    ],
+    "examples": [
+      "The biographer drew on [[copious]] letters, many of which had never been published.",
+      "Her [[copious]] notes reveal a [[meticulous]] thinker who tested every idea before writing.",
+      "The valley owes its rich harvests to [[copious]] rain and mild winters.",
+      "It is ironic that so little is known about the explorer's motives, for he left [[copious]] journals, thousands of pages in all, that record the weather in detail but never mention his feelings.",
+      "The scholar's [[copious]] footnotes, which often occupy more of the page than the text itself, will delight specialists but are likely to discourage the general readers she hopes to attract.",
+      "Even in the face of [[copious]] evidence that the coating was unsafe, including the manufacturer's own tests, regulators delayed action for a decade because no single study was regarded as conclusive."
+    ],
+    "synonyms": [
+      "abundant",
+      "plentiful",
+      "ample"
+    ]
+  },
+  {
+    "word": "deleterious",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "harmful"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "causing damage, often in a gradual or unexpected way"
+      }
+    ],
+    "examples": [
+      "Prolonged isolation can have a [[deleterious]] effect on memory as well as mood.",
+      "The additive was considered [[benign]] until researchers documented its [[deleterious]] effects on the liver.",
+      "Critics warned that the merger would be [[deleterious]] to competition and, in time, to consumers.",
+      "Although the pesticide saved the harvest, its long-term effects were [[deleterious]]: by killing the bees that fertilized the orchards, it eventually reduced the very yields it had been used to protect.",
+      "Some traits that seem purely [[deleterious]] persist because they also confer an advantage; the gene that causes one severe blood disease, for example, also offers protection against malaria.",
+      "The report challenges the assumption that video games are [[deleterious]] to children, finding instead that moderate play is associated with small improvements in attention and problem solving."
+    ],
+    "synonyms": [
+      "damaging",
+      "injurious",
+      "detrimental"
+    ]
+  },
+  {
+    "word": "ephemeral",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "lasting for only a very short time"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "existing briefly, and often valued or mourned for that reason"
+      }
+    ],
+    "examples": [
+      "Fame on social media is usually [[ephemeral]], fading before its owner can profit from it.",
+      "The artist worked in ice and sand, choosing [[ephemeral]] materials to question our desire for permanence.",
+      "Desert flowers are [[ephemeral]], blooming for a few days after rare rains.",
+      "Newspapers were intended to be [[ephemeral]], read in the morning and thrown away by night, yet they now provide historians with some of the most lasting records of ordinary life.",
+      "The boom proved [[ephemeral]]: within two years of the discovery of silver, the mines were exhausted, the banks had closed, and the town's grand hotel stood empty.",
+      "Unlike a painting, which can be examined again and again, a dance performance is [[ephemeral]], existing only while it is performed and surviving afterward chiefly in the memories of its audience."
+    ],
+    "synonyms": [
+      "fleeting",
+      "short-lived",
+      "transient"
+    ]
+  },
+  {
+    "word": "erudite",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "having a lot of knowledge from study"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "showing deep learning gained through extensive reading"
+      }
+    ],
+    "examples": [
+      "The [[erudite]] critic could trace a single image through ten centuries of poetry.",
+      "Though [[erudite]], the lecture was never dull, because the speaker enlivened it with [[candid]] stories.",
+      "Readers without Latin may find the book's [[erudite]] footnotes more of a burden than a help.",
+      "Although the author is plainly [[erudite]], citing sources in nine languages, he wears his learning lightly and never makes the reader feel ignorant for failing to recognize a reference.",
+      "The museum's printed guides were so [[erudite]] that ordinary visitors, baffled by unexplained references to minor Roman poets, tended to ignore them and simply enjoy the statues.",
+      "Her reputation as a popular entertainer led many to overlook how [[erudite]] she was, but the library she left, filled with heavily marked works of philosophy, testifies to a life of serious study."
+    ],
+    "synonyms": [
+      "learned",
+      "scholarly",
+      "well-read"
+    ]
+  },
+  {
+    "word": "frugal",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "careful not to spend too much"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "using money or supplies sparingly"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "simple and inexpensive"
+      }
+    ],
+    "examples": [
+      "Raised by [[frugal]] parents, the magnate still reused envelopes after earning her first million.",
+      "The scientist's [[frugal]] supper of bread and soup reflected habit rather than poverty.",
+      "A [[frugal]] government may [[squander]] more in the long run if it neglects its roads and schools.",
+      "The founder's [[frugal]] habits, which included flying in the cheapest seats and sharing hotel rooms with employees, became part of the company's identity and continued long after it grew rich.",
+      "Nature is often [[frugal]]: rather than evolve an entirely new organ for each purpose, species tend to adapt an existing structure, as when the fins of ancient fish gradually became limbs.",
+      "Although the region's inhabitants are often described as [[frugal]] by temperament, their careful saving is better understood as a rational response to centuries of uncertain harvests."
+    ],
+    "synonyms": [
+      "thrifty",
+      "economical",
+      "sparing"
+    ]
+  },
+  {
+    "word": "garrulous",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "talking too much"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "excessively talkative, especially about unimportant things"
+      }
+    ],
+    "examples": [
+      "The [[garrulous]] guide told so many stories that the group saw only half of the museum.",
+      "Normally [[laconic]], the farmer became [[garrulous]] when the conversation turned to horses.",
+      "The novel's [[garrulous]] narrator reveals far more about himself than he intends.",
+      "The ambassador, normally so [[garrulous]] that aides scheduled extra time for his meetings, said almost nothing that evening, and his silence alarmed them more than any outburst would have done.",
+      "Because the only surviving witness was a [[garrulous]] old sailor who exaggerated every tale he told, historians have been reluctant to accept his account of the shipwreck.",
+      "What distinguishes the two sisters in the novel is not their opinions, which are nearly identical, but their manner: the elder is reserved, while the younger is [[garrulous]] to the point of exhausting her listeners."
+    ],
+    "synonyms": [
+      "talkative",
+      "loquacious",
+      "chatty"
+    ]
+  },
+  {
+    "word": "laconic",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "using very few words"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "brief in speech or writing, sometimes so brief that it seems rude or mysterious"
+      }
+    ],
+    "examples": [
+      "The general's [[laconic]] reply, a single word, ended the negotiation.",
+      "Her [[laconic]] style leaves much unsaid, so the reader must supply the emotion.",
+      "Reporters found the [[laconic]] inventor a difficult subject after his [[garrulous]] partner.",
+      "In an age when political speeches often lasted three hours, the president's [[laconic]] address, barely two minutes long, struck many in the audience as an insult rather than a masterpiece.",
+      "The explorer's diary is frustratingly [[laconic]]: on the day he reached the peak that had killed two previous expeditions, he wrote only that the wind was cold and the view was good.",
+      "Although the detective is [[laconic]], rarely offering more than a few words at a time, his brief remarks are so carefully chosen that other characters repeat them for the rest of the story."
+    ],
+    "synonyms": [
+      "terse",
+      "concise",
+      "succinct"
+    ]
+  },
+  {
+    "word": "meticulous",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "very careful about small details"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "extremely precise and thorough, sometimes to excess"
+      }
+    ],
+    "examples": [
+      "The restoration demanded [[meticulous]] work, since one careless stroke could ruin the fresco.",
+      "So [[meticulous]] were her records that later scientists could repeat each trial exactly.",
+      "The detective's [[meticulous]] notes exposed the [[duplicity]] of a trusted witness.",
+      "The forger was undone not by carelessness but by an excess of care: his copies were so [[meticulous]], free of even the small slips that the original artist always made, that experts grew suspicious.",
+      "Although the general's planning was [[meticulous]], accounting for everything from the tides to the soldiers' breakfasts, it failed to anticipate the simple possibility that the enemy would retreat.",
+      "The historian combines [[meticulous]] research, evident in her use of thousands of unpublished tax records, with a gift for storytelling that is rare among scholars of such precision."
+    ],
+    "synonyms": [
+      "thorough",
+      "precise",
+      "painstaking"
+    ]
+  },
+  {
+    "word": "mitigate",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to make something less bad"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to reduce the severity, force, or pain of something"
+      }
+    ],
+    "examples": [
+      "Sea walls can [[mitigate]] flood damage, but they cannot remove the danger entirely.",
+      "The company's apology did little to [[mitigate]] the anger of customers who felt deceived.",
+      "The judge ruled that the defendant's youth [[mitigated|mitigate]] his guilt without excusing the crime.",
+      "Planting coastal forests will not prevent hurricanes, but it can [[mitigate]] their impact, since dense roots and branches absorb much of the energy of the waves before they reach inland towns.",
+      "The defense offered evidence of the accused man's harsh childhood, hoping not to excuse the crime but to [[mitigate]] the punishment that the court would otherwise be likely to impose.",
+      "Rather than [[mitigating|mitigate]] tensions between the two countries, as its supporters had promised, the trade agreement increased them, because each side soon accused the other of violating its terms."
+    ],
+    "synonyms": [
+      "lessen",
+      "alleviate",
+      "moderate"
+    ]
+  },
+  {
+    "word": "pragmatic",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "practical, and focused on what works"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "guided by practical results rather than by theory or ideals"
+      }
+    ],
+    "examples": [
+      "Faced with a shrinking budget, the mayor took a [[pragmatic]] approach and repaired old bridges first.",
+      "Her decision was [[pragmatic]] rather than principled, for she expected the law to pass in any case.",
+      "The two leaders shared no ideals, but a [[pragmatic]] alliance served them both.",
+      "Although she was often portrayed as a rigid idealist, the reformer was in fact [[pragmatic]], willing to accept half of what she wanted if the alternative was to gain nothing at all.",
+      "The city's decision to legalize street vendors was [[pragmatic]] rather than generous: officials had learned that enforcing the ban cost far more than the vendors could ever be made to pay.",
+      "Philosophers may continue to debate whether scientific models are true, but most working scientists take a [[pragmatic]] view, valuing a model chiefly for its power to make accurate predictions."
+    ],
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible"
+    ]
+  },
+  {
+    "word": "refute",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to prove that something is wrong"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to show by argument or evidence that a claim or theory is false"
+      }
+    ],
+    "examples": [
+      "New fossils [[refute]] the claim that the species vanished before humans arrived.",
+      "To deny an accusation is easy, but to [[refute]] it requires evidence.",
+      "The economist [[refuted|refute]] her critics point by point in a [[lucid]] and [[cogent]] reply.",
+      "Although the new measurements do not [[refute]] the theory, since they fall just within its margin of error, they are sufficiently surprising that several laboratories have begun to repeat the experiment.",
+      "The critic claims to [[refute]] the book's thesis, but he merely expresses his dislike of it, offering neither contrary evidence nor any flaw in the author's reasoning.",
+      "It is difficult to [[refute]] a conspiracy theory, because its believers tend to regard each piece of opposing evidence as further proof of how thoroughly the truth has been hidden."
+    ],
+    "synonyms": [
+      "disprove",
+      "rebut",
+      "discredit"
+    ]
+  },
+  {
+    "word": "tenacious",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "not giving up easily"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "holding firmly to a goal, belief, or object"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "continuing to exist for longer than expected"
+      }
+    ],
+    "examples": [
+      "The [[tenacious]] reporter pursued the story for years after her editors had lost interest.",
+      "Myths about the brain are [[tenacious]], surviving every effort to [[debunk]] them.",
+      "The vine's [[tenacious]] roots had worked their way through solid brick.",
+      "Once formed, first impressions are remarkably [[tenacious]]: participants in the study continued to distrust a stranger even after they were told that the damaging story about him was false.",
+      "The senator was not a gifted speaker, but she was [[tenacious]], introducing the same bill in eleven successive years until her weary opponents finally allowed it to pass.",
+      "Although the invading grass appears delicate, it is so [[tenacious]] that neither fire nor frost destroys it, and gardeners who believe they have removed it often find it again the next spring."
+    ],
+    "synonyms": [
+      "persistent",
+      "determined",
+      "resolute"
+    ]
+  },
+  {
+    "word": "trite",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "boring because people have said it too many times"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "lacking freshness or effect because of constant use"
+      }
+    ],
+    "examples": [
+      "The speech offered only [[trite]] advice about following one's dreams.",
+      "In lesser hands the theme of lost love becomes [[trite]], but the poet makes it seem newly discovered.",
+      "The reviewer called the dialogue [[trite]] and the plot [[prosaic]], yet praised the actors.",
+      "The phrase was once a striking metaphor, but a century of use in advertisements and speeches has made it so [[trite]] that readers no longer notice the image it contains.",
+      "Although the novel's plot is [[trite]], following a poor orphan who proves to be the heir to a fortune, its sharply observed characters make the familiar story seem almost new.",
+      "The reviewer's complaint that the film's message is [[trite]] misses the point: the director presents worn slogans about success precisely in order to expose how empty they are."
+    ],
+    "synonyms": [
+      "hackneyed",
+      "stale",
+      "clichéd"
+    ]
+  },
+  {
+    "word": "alacrity",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "quick and happy willingness to do something"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "cheerful readiness, often shown by a prompt response"
+      }
+    ],
+    "examples": [
+      "She accepted the invitation with [[alacrity]], having waited years for a chance to conduct the orchestra.",
+      "The [[alacrity]] with which the board approved the plan suggested that few members had read it.",
+      "The recruits obeyed with more [[alacrity]] than skill.",
+      "The manager had expected her staff to resist the new schedule, so she was astonished by the [[alacrity]] with which they adopted it, some volunteering to begin that very week.",
+      "Although the ministry responded with [[alacrity]] to complaints from wealthy districts, often sending inspectors within a day, similar reports from poorer areas went unanswered for months.",
+      "The [[alacrity]] with which the scholar accepted the disputed manuscript as genuine is puzzling, for he was ordinarily so cautious that he took years to endorse even minor discoveries."
+    ],
+    "synonyms": [
+      "eagerness",
+      "readiness",
+      "willingness"
+    ]
+  },
+  {
+    "word": "capitulate",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to stop fighting and give in"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to surrender, often after agreeing on terms"
+      },
+      {
+        "partOfSpeech": "verb",
+        "text": "to stop resisting a demand or an argument"
+      }
+    ],
+    "examples": [
+      "After a siege of nine months, the starving city [[capitulated|capitulate]].",
+      "Management [[capitulated|capitulate]] to the union's demands once the strike began to [[impede]] exports.",
+      "The [[tenacious]] negotiator would sooner leave the table than [[capitulate]] on a matter of principle.",
+      "Observers had predicted that the small nation would [[capitulate]] within days, but its citizens resisted so fiercely that the invaders eventually withdrew without achieving any of their goals.",
+      "The publisher at first defended the controversial book, yet it [[capitulated|capitulate]] as soon as advertisers complained, a surrender that dismayed the authors who had trusted its promises.",
+      "To compromise is not necessarily to [[capitulate]]: the union gave up its demand for shorter hours, but in exchange it won higher wages and a voice in the company's decisions."
+    ],
+    "synonyms": [
+      "surrender",
+      "yield",
+      "submit"
+    ]
+  },
+  {
+    "word": "duplicity",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "lying to people by pretending"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "deceitful behavior, especially saying different things to different people"
+      }
+    ],
+    "examples": [
+      "The letters exposed the ambassador's [[duplicity]], for he had promised support to both armies.",
+      "Voters forgave the governor's errors but not her [[duplicity]].",
+      "In the play, the servant's [[duplicity]] is obvious to everyone except his [[placid]] master.",
+      "The spy's success depended on a talent for [[duplicity]] so complete that, when he was finally exposed, each of the two governments he had served believed that he had been loyal only to it.",
+      "What the public took to be [[duplicity]] on the part of the minister was in fact confusion: she had contradicted herself not to deceive anyone but because her own advisers disagreed.",
+      "Although the merchant was admired for his honesty, his account books reveal remarkable [[duplicity]], with one set of figures prepared for the tax collector and another kept for himself."
+    ],
+    "synonyms": [
+      "deceit",
+      "double-dealing",
+      "dishonesty"
+    ]
+  },
+  {
+    "word": "equivocate",
+    "easy": {
+      "partOfSpeech": "verb",
+      "text": "to avoid giving a clear answer"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "verb",
+        "text": "to use unclear language in order to mislead or to avoid commitment"
+      }
+    ],
+    "examples": [
+      "When asked about the missing funds, the treasurer [[equivocated|equivocate]] and then changed the subject.",
+      "A [[candid]] adviser does not [[equivocate]], even when the news is unwelcome.",
+      "The report [[equivocates|equivocate]] on the central question, offering [[ambiguous]] phrases instead of a judgment.",
+      "Pressed to say whether the bridge was safe, the engineer [[equivocated|equivocate]], remarking that all structures carry some risk, and his refusal to answer plainly alarmed the council more than bad news would have.",
+      "While other leaders [[equivocated|equivocate]] about the war, issuing statements that could be read as either support or opposition, the mayor condemned it in terms that no one could misunderstand.",
+      "Scientists who acknowledge uncertainty are sometimes accused of [[equivocating|equivocate]], but there is a difference between evading a question and stating honestly that the evidence does not yet permit an answer."
+    ],
+    "synonyms": [
+      "prevaricate",
+      "hedge",
+      "dodge"
+    ]
+  },
+  {
+    "word": "facile",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "too simple, without careful thought"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "(of an idea or remark) superficial because it ignores real difficulties"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "done or achieved with little effort"
+      }
+    ],
+    "examples": [
+      "The essay offers a [[facile]] explanation of a war whose causes scholars still debate.",
+      "His [[facile]] victory in the first round left him unprepared for a [[tenacious]] opponent.",
+      "It would be [[facile]] to blame the crisis on one banker's greed.",
+      "The book's explanation of the empire's fall is [[facile]], attributing to the weakness of one ruler a collapse that most scholars trace to centuries of plague, debt, and civil war.",
+      "Although comparisons between the brain and a computer are appealing, they are often [[facile]], for they ignore the ways in which living tissue constantly alters its own structure.",
+      "Her prose is so [[facile]], flowing smoothly from one pleasant phrase to the next, that readers may fail to notice how rarely she supports her claims with evidence."
+    ],
+    "synonyms": [
+      "simplistic",
+      "superficial",
+      "glib"
+    ]
+  },
+  {
+    "word": "impetuous",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "acting quickly without thinking"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "done suddenly and with more energy than care"
+      }
+    ],
+    "examples": [
+      "The [[impetuous]] young officer attacked before the main army had arrived.",
+      "Her [[impetuous]] decision to resign surprised colleagues who knew her as [[pragmatic]].",
+      "What seems [[impetuous]] in the hero is later shown to be a [[meticulous]] plan.",
+      "The prince's [[impetuous]] nature, which led him to declare war over a careless joke, stands in sharp contrast to the caution of his mother, who weighed every decision for weeks.",
+      "Although the merger was portrayed in the press as an [[impetuous]] act, conceived over a single dinner, documents show that the two companies had been negotiating in secret for years.",
+      "Investors who make [[impetuous]] decisions, selling in panic whenever prices fall, generally earn less than those who simply leave their money untouched for long periods."
+    ],
+    "synonyms": [
+      "impulsive",
+      "rash",
+      "hasty"
+    ]
+  },
+  {
+    "word": "inchoate",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "just beginning and not fully formed"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "not yet developed, organized, or clearly expressed"
+      }
+    ],
+    "examples": [
+      "The notebook records the [[inchoate]] ideas that later became a [[cogent]] theory of language.",
+      "In its [[inchoate]] stage, the movement had many slogans but no program.",
+      "He felt an [[inchoate]] unease that he could not explain to his friends.",
+      "The philosopher's early notebooks contain only [[inchoate]] versions of the ideas that made her famous, scattered phrases and questions that would take another twenty years to become a system.",
+      "Although discontent was widespread in the provinces, it remained [[inchoate]], a vague sense of injury without leaders or demands, until a pamphlet gave the people a common language for their anger.",
+      "Because the field was still [[inchoate]], with no journals, no agreed methods, and not even a settled name, its founders enjoyed a freedom that later researchers could only envy."
+    ],
+    "synonyms": [
+      "undeveloped",
+      "embryonic",
+      "rudimentary"
+    ]
+  },
+  {
+    "word": "nonchalant",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "calm, as if you do not care"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "appearing relaxed and unconcerned, sometimes on purpose"
+      }
+    ],
+    "examples": [
+      "The pilot's [[nonchalant]] voice kept the passengers from guessing how serious the fault was.",
+      "She gave a [[nonchalant]] shrug, though the review had wounded her deeply.",
+      "Regulators were alarmed by the firm's [[nonchalant]] attitude toward safety.",
+      "The climber's [[nonchalant]] description of the fall, which he mentioned only in passing, so contrasted with his broken arm and torn clothing that the reporters thought he was joking.",
+      "Although the actor tried to appear [[nonchalant]] as the winners were announced, leaning back and studying the ceiling, his trembling hands revealed how much the prize meant to him.",
+      "Officials have been strangely [[nonchalant]] about the falling water table, insisting that there is no cause for alarm even as wells that served the region for centuries run dry."
+    ],
+    "synonyms": [
+      "unconcerned",
+      "casual",
+      "indifferent"
+    ]
+  },
+  {
+    "word": "perfunctory",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "done quickly and without real interest"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "carried out only as a duty, with little care or effort"
+      }
+    ],
+    "examples": [
+      "The inspector made a [[perfunctory]] tour of the plant and overlooked several obvious hazards.",
+      "Their [[perfunctory]] apology only deepened the family's anger.",
+      "After forty years of marriage, their conversations had become polite but [[perfunctory]].",
+      "The airline's response to the accident was [[perfunctory]], a two-sentence statement that expressed regret in the most general terms and neither named the victims nor promised an investigation.",
+      "Although the law requires a public hearing before any historic building is demolished, such hearings are often [[perfunctory]], lasting only minutes and never altering a decision already made.",
+      "The author devotes three hundred pages to the king's battles but only a [[perfunctory]] paragraph to his legal reforms, even though the latter shaped the nation far more deeply."
+    ],
+    "synonyms": [
+      "cursory",
+      "superficial",
+      "mechanical"
+    ]
+  },
+  {
+    "word": "prosaic",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "ordinary and not interesting"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "lacking imagination or beauty"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "text": "relating to everyday, practical matters"
+      }
+    ],
+    "examples": [
+      "The explanation for the strange lights was [[prosaic]], for they came from a fishing boat.",
+      "Critics found the translation accurate but [[prosaic]], with none of the original's music.",
+      "Between bursts of inspiration, the inventor dealt with [[prosaic]] concerns such as rent and taxes.",
+      "Although legend attributes the ship's disappearance to a sea monster, the most likely cause is more [[prosaic]]: an overloaded deck, a poorly secured hatch, and a sudden change in the wind.",
+      "The poet's genius lay in her ability to find wonder in the most [[prosaic]] objects, so that a cracked cup or a pair of old boots becomes, in her hands, a source of revelation.",
+      "Biographies of great scientists tend to emphasize sudden flashes of insight, but the reality is usually [[prosaic]], consisting of years of routine measurement interrupted by occasional small successes."
+    ],
+    "synonyms": [
+      "ordinary",
+      "unimaginative",
+      "commonplace"
+    ]
+  },
+  {
+    "word": "sagacious",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "wise"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "having good judgment and a deep understanding of people and situations"
+      }
+    ],
+    "examples": [
+      "A [[sagacious]] investor, she sold her shares months before the market collapsed.",
+      "The king ignored his most [[sagacious]] adviser and trusted those who flattered him.",
+      "The editorial was [[sagacious]] in its warning that the peace would be [[ephemeral]].",
+      "The queen's decision to delay the invasion, mocked at the time as cowardice, now seems [[sagacious]], for within a month storms had destroyed the fleets of her more impatient rivals.",
+      "Although he had little formal education, the old farmer was so [[sagacious]] about human motives that neighbors, and even lawyers from the city, traveled for miles to seek his counsel.",
+      "It does not take a particularly [[sagacious]] observer to see that the plan will fail: it depends on the cooperation of the very officials whose power it is designed to reduce."
+    ],
+    "synonyms": [
+      "wise",
+      "shrewd",
+      "astute"
+    ]
+  },
+  {
+    "word": "surreptitious",
+    "easy": {
+      "partOfSpeech": "adjective",
+      "text": "done secretly"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "adjective",
+        "text": "done in a hidden way because others would not approve"
+      }
+    ],
+    "examples": [
+      "The clerk took [[surreptitious]] photographs of the documents and sent them to a newspaper.",
+      "A [[surreptitious]] glance at the clock revealed how little the [[erudite]] lecture had held his attention.",
+      "The regime could not stop the [[surreptitious]] trade in forbidden books.",
+      "Because the authorities had banned all meetings of the society, its members were forced to be [[surreptitious]], gathering in cellars at night and recording their decisions in code.",
+      "The company did not announce that it was reducing the size of its products; the change was [[surreptitious]], and it was discovered only when a customer compared an old box with a new one.",
+      "Although the researchers filmed the animals openly at first, they found that only [[surreptitious]] observation, from behind a screen of leaves, captured behavior that was entirely natural."
+    ],
+    "synonyms": [
+      "secret",
+      "stealthy",
+      "clandestine"
+    ]
+  },
+  {
+    "word": "temerity",
+    "easy": {
+      "partOfSpeech": "noun",
+      "text": "too much confidence, in a way that seems rude or foolish"
+    },
+    "advanced": [
+      {
+        "partOfSpeech": "noun",
+        "text": "reckless boldness that ignores danger or the respect owed to others"
+      }
+    ],
+    "examples": [
+      "The intern had the [[temerity]] to [[refute]] the director in front of the entire board.",
+      "Few scholars had the [[temerity]] to question a theory that had stood for a century.",
+      "What his admirers called courage, his officers called [[temerity]].",
+      "In a court where even princes chose their words with care, the young scribe had the [[temerity]] to correct the emperor's grammar, an act for which he was fortunate to lose only his position.",
+      "Established critics were outraged less by the quality of the painter's work than by her [[temerity]] in exhibiting it at all, since she had never studied at a recognized academy.",
+      "What now seems a modest proposal was once regarded as an act of astonishing [[temerity]], for no one had previously dared to suggest that the church's own calendar was wrong."
+    ],
+    "synonyms": [
+      "audacity",
+      "recklessness",
+      "nerve"
+    ]
+  }
+]

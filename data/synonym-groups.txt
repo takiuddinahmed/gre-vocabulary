@@ -1,0 +1,546 @@
+# Each line is a group of words from data/words.csv that are synonyms of one another.
+# A word can be in more than one group. The word page links each word to the others in its groups.
+aberrant anomalous
+aberration anomaly
+abjure repudiate
+abjure retract
+abjure retract repudiate
+aboveboard candid
+abrogate rescind countermand
+abstruse recondite esoteric arcane obscure
+accolade panegyric
+acme apex apogee pinnacle summit zenith
+acrimony discord
+adamant dogmatic inexorable uncompromising
+adamant obdurate obstinate intransigent uncompromising
+adamant tenacious
+adjudicate resolve
+admonish rebuke reproach upbraid chastise castigate objurgate
+advocate champion espouse
+affable amiable genial
+affluent flush
+alacrity celerity
+amalgam hodgepodge
+ambiguous equivocal
+ambiguous obscure opaque cryptic
+ameliorate mitigate
+amorphous ambiguous
+anemic insipid
+animosity antipathy enmity acrimony
+anodyne innocuous
+anodyne insipid
+anomalous erratic
+antiquated archaic hoary
+apathetic nonchalant
+aphorism apothegm epigram maxim
+aplomb sangfroid
+apostate heretic
+apostate quisling
+apotheosis acme apogee pinnacle zenith
+appease assuage conciliate mollify placate propitiate
+apprehension presentiment
+apprehension qualm
+appurtenant concomitant
+arbitrary capricious
+arcane cryptic inscrutable esoteric
+arrant consummate thoroughgoing
+arrogate appropriate
+artful conniving
+artful disingenuous
+artful elusive
+artifice subterfuge ploy gambit
+artless callow
+artless candid ingenuous
+artless guileless ingenuous
+ascribe impute
+asperity acrimony
+assuage mitigate
+attenuate enervate
+attenuate undermine
+audacious foolhardy
+audacious insolent
+audacity temerity effrontery gall presumption
+augment wax
+auspicious propitious
+austere ascetic spartan
+austere stringent
+autocratic dictatorial imperious peremptory
+autocratic magisterial dictatorial
+avarice cupidity
+avert preclude preempt
+avid voracious
+badger hector hound
+balk demur
+banal quotidian mundane
+banality platitude
+banality platitude bromide
+banish ostracize
+banish relegate
+becoming decorous
+belittle denigrate demean
+bellicose belligerent pugnacious truculent contentious
+bellicose martial
+belligerent factious fractious
+belligerent inimical
+benign innocuous
+besiege assail
+besiege badger
+besmirch tarnish vilify denigrate
+bilious petulant fractious
+blatant patent conspicuous
+bleak forlorn
+bolster buttress
+bolster champion
+bolster corroborate
+boon perquisite
+boorish insolent impudent impertinent
+brazen impudent audacious
+bridle bristle
+bridle check stem
+browbeat cow hector
+bucolic pastoral rustic
+bucolic provincial
+bumbling gauche
+burgeon wax
+byzantine elaborate
+callow fledgling
+callow ingenuous
+callow puerile
+calumny canard
+candid forthright aboveboard forthcoming
+candidness artlessness
+capitulate cede
+capitulate concede
+capricious fickle mercurial erratic
+carping querulous
+castigate excoriate lambast pillory vituperate censure objurgate upbraid
+catholic cosmopolitan
+catholic expansive
+cavalier nonchalant
+cavalier perfunctory
+cede concede
+censor squelch
+censure chastise castigate admonish
+chary leery
+chauvinism jingoism
+chauvinist jingoist
+check stem
+chortle guffaw
+churlish boorish surly
+churlish insolent
+circumscribe qualify
+circumvent elude
+circumvent eschew
+coalesce conflate
+cogent telling
+colossal prodigious
+commendable laudable creditable estimable
+commensurate tantamount
+complaisant amenable docile tractable
+conciliate reconcile
+conducive propitious auspicious
+conflate confound
+confound flummox
+conspicuous egregious
+contemptuous haughty
+contemptuous supercilious
+contentious fractious factious pugnacious
+contingent provisional
+contrive machinate
+conundrum quandary
+convivial gregarious
+convivial jovial genial
+convoluted byzantine involved tortuous
+convoluted elaborate
+copious profuse
+cornucopia profusion myriad raft
+cryptic esoteric
+cryptic obscure opaque inscrutable
+cumbersome maladroit gauche
+cumbersome ponderous
+dearth paucity exiguity
+debase subvert
+decry censure
+decry excoriate pillory castigate
+decry objurgate
+deferential reverent
+degrade debase
+degrade debase demean
+deign patronize
+deleterious detrimental pernicious inimical
+demur remonstrate
+demure taciturn
+deride lampoon
+derisive contemptuous
+derisive snide sardonic
+derivative trite hackneyed
+derive glean
+derogative pejorative
+destitute indigent impecunious penurious
+destitute insolvent
+devolve delegate
+diabolical fell
+diatribe tirade harangue screed polemic broadside invective
+differentiate discriminate
+diffident retiring demure reticent
+dilapidated derelict
+diligent industrious sedulous
+diligent meticulous
+diligent scrupulous
+discord variance
+discreet provident
+disenfranchise ostracize
+disheartened crestfallen
+disparate discrete
+dispassionate phlegmatic stolid
+dispatch delegate
+dissemble prevaricate
+disseminate promulgate
+docile tractable amenable malleable
+dog hound
+dogmatic intransigent
+doleful dolorous lugubrious melancholy
+doleful lachrymose dolorous elegiac
+doleful morose saturnine
+dovetail reconcile
+dupe hoodwink fleece
+duplicity perfidy
+ebullient effervescent
+eccentric raffish
+eccentric whimsical
+eclectic catholic
+eclectic expansive
+edifying didactic
+effervescent scintillating
+efficacious telling
+efficacious trenchant
+egregious abysmal
+egregious blatant
+elaborate expound
+elaborate involved
+elegiac doleful
+elude circumvent
+embroiled complicit
+eminent conspicuous
+eminent illustrious
+empathetic solicitous
+enamor mesmerize
+endemic indigenous
+enervate undermine
+enervate unnerve
+enormity turpitude
+enthrall enamor
+enthrall mesmerize
+ephemeral evanescent transient transitory
+equivocal obscure
+equivocate hedge
+equivocate prevaricate hedge
+erratic sporadic intermittent
+erudite cerebral
+eschew abstain
+espouse bolster
+ethereal gossamer
+evasive elusive
+evasive equivocal
+exacerbate compound
+exacting fastidious
+exacting meticulous
+exacting stringent
+exacting taxing arduous laborious
+exalt lionize hail
+exalt venerate
+exasperate gall irk rile
+excruciating insufferable
+exemplar precedent
+exhort enjoin
+exhort goad
+exonerate vindicate
+exorbitant superfluous
+exorbitant unconscionable
+expound elucidate
+expunge eradicate
+expurgate bowdlerize censor
+facile frivolous
+facile perfunctory
+fastidious pedantic
+fawn grovel kowtow
+fawn ingratiate
+fecund prolific
+fete exalt
+fete hail
+fete lionize
+fickle protean
+flag languish
+fledgling embryonic
+fledgling tyro
+fleece mulct
+flippant facetious
+flippant frivolous
+flippant impertinent impudent insolent
+flux vicissitude
+foment engender
+foment goad
+foolhardy rash impetuous imprudent
+forlorn bereft
+forthright vociferous
+fortuitous inadvertent
+frivolous picayune negligible
+frugal thrifty economical parsimonious
+frugal thrifty economical provident
+frustrate hamper stymie thwart impede encumber
+furtive surreptitious
+gaffe malapropism
+gaffe solecism
+gainsay belie
+gainsay refute
+galvanize goad
+gauche maladroit bumbling
+genteel decorous
+glib facile
+glib perfunctory
+glut surfeit
+graft venality malfeasance
+grandiloquent sententious turgid
+grandiloquent turgid
+halcyon pastoral
+halcyon placid serene
+hamper impede encumber hobble
+hamper thwart
+haphazard arbitrary
+haphazard erratic
+haughty presumptuous
+haughty supercilious imperious overweening
+hauteur presumption hubris
+hegemony ascendancy primacy
+heyday acme apex apogee pinnacle summit
+heyday zenith
+hubris hauteur
+hubris presumption
+humdrum insipid jejune pedestrian
+humdrum plodding pedestrian
+iconoclast heretic maverick
+iconoclastic maverick
+idiosyncrasy foible
+ignoble base
+ignoble ignominious
+imbroglio conundrum
+imbroglio quandary
+immutable irrevocable
+impartial equitable evenhanded disinterested dispassionate
+impeccable unimpeachable
+impecunious insolvent
+impending forthcoming
+imperious magisterial peremptory autocratic
+impermeable impervious
+impertinent impudent insolent
+impertinent presumptuous
+impetuous precipitate rash
+implacable vindictive
+improvident imprudent
+improvident myopic
+impugn gainsay
+incense rile exasperate
+incessant perennial
+inchoate embryonic rudimentary
+inclement tempestuous
+incongruous anomalous
+incontrovertible irrefutable unassailable
+incorrigible inveterate
+indict implicate
+inexorable implacable
+inexorable ineluctable
+infelicitous unseemly
+inimical malevolent
+inimitable unprecedented
+inkling intimation
+insidious pernicious
+insidious surreptitious furtive
+insidious treacherous
+insipid jejune
+insipid pedestrian prosaic banal
+insouciance indifference apathy
+intermittent sporadic
+intransigent inexorable
+intrepid doughty plucky mettlesome audacious
+inveterate entrenched
+inviolate inviolable
+inviolate pristine
+irascible choleric splenetic bilious peevish
+irascible choleric splenetic peevish petulant fractious
+irk rankle gall exasperate rile
+irresolute ambivalent
+itinerant peripatetic errant
+jaundice umbrage
+jejune facile
+jejune pedestrian
+jejune puerile
+jejune vacuous
+jocular facetious
+jocular whimsical
+jubilant ebullient
+lachrymose maudlin
+laconic aphoristic
+laconic taciturn reticent
+lampoon pillory
+languid lethargic
+languish flag
+languish pine
+largess altruism
+lascivious wanton
+limpid pellucid lucid
+lucid limpid pellucid
+lugubrious lachrymose
+lugubrious morose saturnine
+malapropism solecism
+malevolent baleful
+malevolent vindictive
+malodorous noisome
+maudlin mawkish sentimental
+maunder meander
+mendacity duplicity
+meticulous fastidious punctilious scrupulous
+meticulous thoroughgoing
+miscreant reprobate
+modicum pittance
+modicum smattering
+moot contentious
+mordant sardonic
+mordant vitriolic acerbic sardonic
+mundane quotidian prosaic humdrum pedestrian
+munificent magnanimous unstinting
+munificent profuse unstinting
+muted tempered
+myopic blinkered
+myopic parochial provincial
+negligible immaterial
+negligible picayune
+nettlesome taxing
+obdurate inexorable
+obliging complaisant
+obliging solicitous
+obsequious deferential
+ornate elaborate
+ossify crystallize
+ostentatious ornate
+overweening presumptuous
+paragon exemplar
+parochial provincial blinkered
+parsimonious penurious
+parvenu arriviste
+pedantic punctilious
+pedestrian prosaic humdrum banal
+peevish petulant querulous
+perceive register
+pertinent germane relevant
+perturb unnerve
+phlegmatic stolid unflappable
+pithy aphoristic sententious
+pithy laconic
+placid phlegmatic
+placid serene
+platitude bromide
+plodding pedestrian
+plodding ponderous
+ponderous turgid
+portentous baleful
+posit maintain
+precarious treacherous
+precipitate impetuous
+precipitous precipitate
+preclude proscribe
+preempt supplant
+prodigal profligate improvident spendthrift
+profligate rakish
+proponent advocate champion
+protean mercurial
+provincial rustic
+provisional transitory
+quail cow
+quail start
+qualm reservation
+quip epigram
+raffish rakish
+rarefied esoteric
+ravenous voracious
+rebuke censure reproach
+rebuke lambast
+rebuke remonstrate
+recrimination reproach
+redress ameliorate
+refractory fractious unruly obstreperous restive
+refractory obstinate intransigent obdurate
+refute debunk
+remiss derelict
+remiss slapdash
+retract rescind
+ribald lascivious
+row imbroglio
+sagacious perspicacious percipient
+sanguine pollyannaish
+sardonic contemptuous
+saturnine morose sullen
+savvy sagacious
+semblance simulacrum
+semblance veneer
+sententious didactic
+sententious sanctimonious
+slapdash haphazard
+slapdash perfunctory
+smug complacent
+smug overweening
+snide supercilious
+sordid base
+spurious apocryphal
+spurious factitious ersatz
+spurious specious fallacious
+spurn repudiate
+spurn snub
+squander dissipate
+staid decorous
+stalwart robust
+staunch stem
+steadfast adamant
+steadfast staunch stalwart
+steadfast tenacious
+steadfast uncompromising
+stringent austere
+stymie thwart frustrate impede
+sullen petulant
+surly sullen morose
+tawdry sordid
+telltale telling
+tempestuous vehement
+tenacious obstinate
+timorous craven
+timorous diffident
+torpor apathy
+tout hail
+transmute morph
+travesty lampoon
+trenchant acerbic mordant
+trenchant incisive
+tribulation travail
+trite hackneyed banal
+tumult melee
+unassailable impregnable inviolable
+unassailable unimpeachable
+uncanny inscrutable
+undermine subvert
+underwrite defray
+unequivocal lucid
+unforthcoming reticent taciturn
+untenable unviable
+untoward unpropitious
+untoward unseemly indecorous
+urbane cosmopolitan
+urbane genteel debonair
+vaunted illustrious
+veracious candid
+vicissitude flux
+vilify vituperate
+vitriol invective
+vitriolic acerbic
+vociferous obstreperous
+vociferous vehement
+volubility prolixity
+whimsical capricious

@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.generated/
+public/styles.css
+.DS_Store
+.env*
+.dev.vars*
+public/flashcards.js
+public/word.js
+__pycache__/

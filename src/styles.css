@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-page: var(--page);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --font-word: Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --ink: #17211d;
+  --soft: #55625c;
+  --line: #d9e0dc;
+  --accent: #0b6b4b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111714;
+    --ink: #e8eeea;
+    --soft: #a3b0a9;
+    --line: #2c3631;
+    --accent: #6fd3ab;
+  }
+}
+
+/* Stops the zoom on a double tap, so that fast taps on the buttons work. */
+a,
+button {
+  touch-action: manipulation;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+/* The script moves the focus to tabindex="-1" elements, so they need no outline. */
+:focus-visible:not([tabindex="-1"]) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

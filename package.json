@@ -1,0 +1,32 @@
+{
+  "name": "gre-vocabulary",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "build:words": "node scripts/build-words.ts",
+    "build:css": "tailwindcss -i src/styles.css -o public/styles.css --minify",
+    "build:client": "esbuild src/client/flashcards.tsx src/client/word.ts --bundle --minify --format=esm --target=es2022 --outdir=public --tsconfig-raw='{\"compilerOptions\":{\"jsx\":\"react-jsx\",\"jsxImportSource\":\"hono/jsx/dom\"}}'",
+    "build": "npm run build:words && npm run build:css && npm run build:client",
+    "test": "npm run build:words && vitest run",
+    "typecheck": "npm run build:words && tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^5.0.5",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

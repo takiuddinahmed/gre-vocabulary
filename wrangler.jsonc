@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gre-vocabulary",
+  "main": "src/index.tsx",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  // Wrangler runs this before "dev" and "deploy", and again after a change in these folders.
+  "build": { "command": "npm run build", "watch_dir": ["src", "data"] }
+}
