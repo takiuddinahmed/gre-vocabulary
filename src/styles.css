@@ -34,6 +34,11 @@ button {
   touch-action: manipulation;
 }
 
+/* The script adds this class to the sentence that the learner selects in the passage. */
+.selected-sentence {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
 body {
   background: var(--page);
   color: var(--ink);

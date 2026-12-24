@@ -3,6 +3,8 @@ import { jsxRenderer } from "hono/jsx-renderer";
 import { decks } from "./decks";
 import { DecksPage, HomePage, NotFoundPage, SimilarPage, StudyPage, WordPage } from "./pages";
 import { PAGE_SIZE, parsePage } from "./pagination";
+import { PassagePage, ReadingDeckPage, ReadingDecksPage } from "./reading-pages";
+import { readingDecks } from "./readings";
 import { searchWords } from "./search";
 import { searchGroups, singleWords } from "./similar";
 import { levels } from "./vocab";
@@ -78,6 +80,19 @@ app.get("/flashcards", (c) => c.render(<DecksPage />));
 app.get("/flashcards/:deck", (c) => {
   const deck = decks.find(({ id }) => id === c.req.param("deck"));
   return deck ? c.render(<StudyPage deck={deck} />) : c.notFound();
+});
+
+app.get("/reading", (c) => c.render(<ReadingDecksPage />));
+
+app.get("/reading/:deck", (c) => {
+  const reading = readingDecks.find(({ deck }) => deck === c.req.param("deck"));
+  return reading ? c.render(<ReadingDeckPage reading={reading} />) : c.notFound();
+});
+
+app.get("/reading/:deck/:number", (c) => {
+  const reading = readingDecks.find(({ deck }) => deck === c.req.param("deck"));
+  const number = reading && parsePage(c.req.param("number"), reading.passages.length);
+  return number ? c.render(<PassagePage reading={reading} number={number} />) : c.notFound();
 });
 
 app.notFound((c) => {

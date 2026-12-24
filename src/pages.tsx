@@ -20,11 +20,12 @@ export function Layout({ title, description, children }: PropsWithChildren<{ tit
       </head>
       <body>
         <header class="border-b border-line">
-          <nav aria-label="Main" class="mx-auto flex max-w-3xl flex-wrap items-center gap-x-6 px-4 sm:px-5">
+          <nav aria-label="Main" class="mx-auto flex max-w-3xl flex-wrap items-center gap-x-5 px-4 max-[380px]:gap-x-3 max-[380px]:text-sm sm:gap-x-6 sm:px-5">
             <a href="/" class="w-full pt-3 font-semibold sm:mr-auto sm:w-auto sm:py-4">GRE Vocabulary</a>
             <a href="/" class="py-3 hover:text-accent sm:py-4">Words</a>
             <a href="/similar" class="py-3 hover:text-accent sm:py-4">Similar words</a>
             <a href="/flashcards" class="py-3 hover:text-accent sm:py-4">Flashcards</a>
+            <a href="/reading" class="py-3 hover:text-accent sm:py-4">Reading</a>
           </nav>
         </header>
         <main class="mx-auto max-w-3xl px-4 py-6 sm:px-5 sm:py-10">{children}</main>

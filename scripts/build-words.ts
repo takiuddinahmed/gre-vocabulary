@@ -1,7 +1,8 @@
-// Checks the word data and writes one JSON file that the Worker imports.
+// Checks the word data and the reading data, and writes the JSON files that the Worker imports.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { checkReading, type DeckReading } from "../src/reading.ts";
 import { linkSynonyms, parseGroups } from "../src/synonyms.ts";
-import { checkEntries, parseWordList, type Entry } from "../src/vocab.ts";
+import { checkEntries, parseWordList, wordsByForm, type Entry } from "../src/vocab.ts";
 
 const wordList = parseWordList(readFileSync("data/words.csv", "utf8"));
 const entries = readdirSync("data/entries")
@@ -19,6 +20,10 @@ const groups = parseGroups(readFileSync("data/synonym-groups.txt", "utf8"));
 for (const word of new Set(groups.flat())) {
   if (!wordList.has(word)) errors.push(`${word}: the word is in data/synonym-groups.txt but not in data/words.csv`);
 }
+const readings = readdirSync("data/reading")
+  .filter((file) => file.endsWith(".json"))
+  .map((file) => JSON.parse(readFileSync(`data/reading/${file}`, "utf8")) as DeckReading);
+errors.push(...checkReading(readings, wordList, wordsByForm(wordList.keys())));
 const listSynonyms = linkSynonyms(entries, groups);
 // A missing sound must not stop the site during development. src/index.test.ts makes sure that all the files exist.
 const silent = entries.filter(({ word }) => !existsSync(`public/audio/${word}.mp3`)).length;
@@ -38,4 +43,5 @@ if (errors.length > 0) {
     listSynonyms: listSynonyms.get(entry.word),
   }));
   writeFileSync(".generated/words.json", JSON.stringify(words));
+  writeFileSync(".generated/reading.json", JSON.stringify(readings));
 }
