@@ -10,7 +10,7 @@ The site uses [Hono](https://hono.dev) on Cloudflare Workers.
 
 ## Run the site
 
-You need Node.js 22.18 or later.
+You need Node.js 24 or later.
 
 ```sh
 npm install
