@@ -5,6 +5,7 @@ A website to learn 1011 GRE words. Each word has an easy meaning, precise meanin
 - Word list with search, levels, and page numbers
 - Groups of similar words for revision
 - Flashcards in 20 decks, with a review schedule. The browser saves the progress, so no login is necessary.
+- GRE-style reading passages with questions and explanations. One deck is ready. These are not official ETS questions.
 
 The site uses [Hono](https://hono.dev) on Cloudflare Workers.
 
@@ -25,6 +26,7 @@ Run `npm run build` and then `npm test` to test the site. Run `npm run deploy` t
 - `data/entries/` holds the meanings, sentences, and synonyms. The mark `[[form|word]]` shows a list word in a sentence.
 - `data/synonym-groups.txt` holds the groups of similar words.
 - `data/pronunciations.json` holds the phonetic text.
+- `data/reading/` holds the reading passages, one file for each deck. Run `npm run report:reading` to see the numbers.
 
 If you change a pronunciation, run `scripts/build-audio.py` for that word. The file explains how to get the voice model.
 

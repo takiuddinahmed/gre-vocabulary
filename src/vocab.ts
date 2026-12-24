@@ -67,6 +67,18 @@ export function parseWordList(csv: string): Map<string, Level> {
   return new Map(rows.map((row) => row.split(",") as [string, Level]));
 }
 
+/** Maps each usual spelling to its list word. */
+export function wordsByForm(wordList: Iterable<string>): Map<string, string> {
+  const words = [...wordList];
+  const wordByForm = new Map<string, string>();
+  for (const word of words) {
+    for (const form of formsOf(word)) if (!wordByForm.has(form)) wordByForm.set(form, word);
+  }
+  // An exact list word wins over an inflected form of a different word.
+  for (const word of words) wordByForm.set(word, word);
+  return wordByForm;
+}
+
 /** Pass `finished` to check one batch: it names the words that have an entry in a different batch. */
 export function checkEntries(entries: Entry[], wordList: Map<string, Level>, finished: Iterable<string> = []) {
   const errors: string[] = [];
@@ -80,12 +92,7 @@ export function checkEntries(entries: Entry[], wordList: Map<string, Level>, fin
 
   for (const word of finished) written.add(word);
 
-  const wordByForm = new Map<string, string>();
-  for (const word of wordList.keys()) {
-    for (const form of formsOf(word)) if (!wordByForm.has(form)) wordByForm.set(form, word);
-  }
-  // An exact list word wins over an inflected form of a different word.
-  for (const word of wordList.keys()) wordByForm.set(word, word);
+  const wordByForm = wordsByForm(wordList.keys());
 
   for (const entry of entries) {
     const fail = (message: string) => errors.push(`${entry.word}: ${message}`);

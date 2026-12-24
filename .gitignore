@@ -7,4 +7,5 @@ public/styles.css
 .dev.vars*
 public/flashcards.js
 public/word.js
+public/reading.js
 __pycache__/

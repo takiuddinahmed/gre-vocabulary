@@ -10,10 +10,11 @@
     "dev": "wrangler dev",
     "build:words": "node scripts/build-words.ts",
     "build:css": "tailwindcss -i src/styles.css -o public/styles.css --minify",
-    "build:client": "esbuild src/client/flashcards.tsx src/client/word.ts --bundle --minify --format=esm --target=es2022 --outdir=public --tsconfig-raw='{\"compilerOptions\":{\"jsx\":\"react-jsx\",\"jsxImportSource\":\"hono/jsx/dom\"}}'",
+    "build:client": "esbuild src/client/flashcards.tsx src/client/word.ts src/client/reading.ts --bundle --minify --format=esm --target=es2022 --outdir=public --tsconfig-raw='{\"compilerOptions\":{\"jsx\":\"react-jsx\",\"jsxImportSource\":\"hono/jsx/dom\"}}'",
     "build": "npm run build:words && npm run build:css && npm run build:client",
     "test": "npm run build:words && vitest run",
     "typecheck": "npm run build:words && tsc --noEmit",
+    "report:reading": "npm run -s build:words 1>&2 && esbuild scripts/reading-report.ts --bundle --platform=node --format=esm --log-level=error | node --input-type=module",
     "deploy": "wrangler deploy"
   },
   "dependencies": {

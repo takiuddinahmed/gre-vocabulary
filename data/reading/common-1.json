@@ -1,0 +1,2952 @@
+{
+  "deck": "common-1",
+  "references": [
+    "https://www.ets.org/gre/test-takers/general-test/prepare/content/verbal-reasoning.html",
+    "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+    "https://daily.jstor.org/in-defense-of-the-humanities/",
+    "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+    "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162",
+    "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons"
+  ],
+  "passages": [
+    {
+      "id": "common-1-p01",
+      "title": "How a Swarm Begins",
+      "topic": "Biology and evolution",
+      "subject": "Insect behavior",
+      "difficulty": "Easy",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "A locust swarm begins with rain."
+        },
+        {
+          "id": "s2",
+          "text": "When rain falls on dry country, the vegetation burgeons, and locusts that have been living apart, shy and inconspicuous, find enough food to breed in large numbers."
+        },
+        {
+          "id": "s3",
+          "text": "The abundance is transient."
+        },
+        {
+          "id": "s4",
+          "text": "As the land dries again, the enlarged population is forced together on the few green patches that remain, and there the insects, which ordinarily avoid one another, cannot help but touch."
+        },
+        {
+          "id": "s5",
+          "text": "Contact of this kind sets off a rapid change: the locusts become gregarious, keeping together even when there is room to separate, and their ravenous bands begin to march and, once their wings have developed, to fly."
+        },
+        {
+          "id": "s6",
+          "text": "The two forms can differ so greatly in color and conduct that the solitary and swarming forms of one species, the migratory locust, were long classified as different insects."
+        },
+        {
+          "id": "s7",
+          "text": "An observer who knew only the quiet form might suppose the swarm to be aberrant, the product of some disease; it is instead the expression of a capacity that the solitary insect already carries and that crowding calls forth."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "burgeon",
+          "form": "burgeons",
+          "sentence": "s2",
+          "partOfSpeech": "verb",
+          "meaning": "grows quickly",
+          "clue": "Rain on dry country is the cause, and more food is the result."
+        },
+        {
+          "word": "transient",
+          "form": "transient",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "lasting only a short time",
+          "clue": "The next sentence begins \"As the land dries again\".",
+          "otherMeaning": "noun: a person who stays in a place for only a short time"
+        },
+        {
+          "word": "gregarious",
+          "form": "gregarious",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "living and moving in a group",
+          "clue": "The next words explain it: \"keeping together even when there is room to separate\".",
+          "otherMeaning": "of a person: fond of company"
+        },
+        {
+          "word": "ravenous",
+          "form": "ravenous",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "extremely hungry",
+          "clue": "The enlarged population has only \"the few green patches that remain\" for food.",
+          "otherMeaning": "intensely eager for something"
+        },
+        {
+          "word": "aberrant",
+          "form": "aberrant",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "not normal",
+          "clue": "It is parallel to \"the product of some disease\"."
+        },
+        {
+          "word": "capacity",
+          "form": "capacity",
+          "sentence": "s7",
+          "partOfSpeech": "noun",
+          "meaning": "the ability to do something",
+          "clue": "The solitary insect \"already carries\" it, and crowding makes it appear.",
+          "otherMeaning": "the most that something can hold"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p01-q1",
+          "format": "single",
+          "skill": "Primary purpose",
+          "difficulty": "Easy",
+          "prompt": "The primary purpose of the passage is to",
+          "options": [
+            {
+              "id": "a",
+              "text": "argue that swarms are caused by disease rather than by crowding",
+              "why": "The last sentence rejects disease as the cause."
+            },
+            {
+              "id": "b",
+              "text": "defend an old classification of locusts against later criticism",
+              "why": "The old classification was wrong, and the passage mentions it only as an example."
+            },
+            {
+              "id": "c",
+              "text": "propose that swarms be prevented by limiting the growth of plants",
+              "why": "The passage explains swarms. It does not propose a method to stop them."
+            },
+            {
+              "id": "d",
+              "text": "trace the conditions that turn scattered insects into a swarm"
+            },
+            {
+              "id": "e",
+              "text": "compare the damage done to vegetation by two species of locust",
+              "why": "The passage describes two forms of an insect. It does not compare the damage of two species."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "Look at how the sentences follow one another: rain, plants, more locusts, dry land, contact, and a swarm. Most of the passage describes this chain of causes.",
+          "evidence": [
+            "s2",
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "id": "common-1-p01-q2",
+          "format": "sentence",
+          "skill": "Function of a sentence",
+          "difficulty": "Easy",
+          "prompt": "Select the sentence that uses a fact from the history of science to show how different the two forms of a locust can be.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence introduces the first cause."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence describes the effect of rain."
+            },
+            {
+              "id": "s3",
+              "why": "This sentence says that the abundance does not last."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence explains how the insects come into contact."
+            },
+            {
+              "id": "s5",
+              "why": "This sentence describes the change in behavior."
+            },
+            {
+              "id": "s7",
+              "why": "This sentence describes a possible wrong idea of an observer. It is not a historical fact."
+            }
+          ],
+          "correct": [
+            "s6"
+          ],
+          "explanation": "The words \"were long classified as different insects\" describe a past scientific mistake. The structure \"so greatly ... that\" shows that the mistake is evidence of the difference.",
+          "evidence": [
+            "s6"
+          ]
+        },
+        {
+          "id": "common-1-p01-q3",
+          "format": "multiple",
+          "skill": "Cause and effect",
+          "difficulty": "Medium",
+          "prompt": "According to the passage, which of the following is true of the events that lead to a swarm? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Crowding results from a reduction in the area covered by vegetation.",
+              "why": "Sentence 4 says that the locusts are forced together on the few green patches that remain."
+            },
+            {
+              "id": "b",
+              "text": "The insects are forced into contact while vegetation is still plentiful.",
+              "why": "This puts the events in the wrong order. The locusts increase when plants are plentiful, but they touch only after the land dries."
+            },
+            {
+              "id": "c",
+              "text": "The insects take flight before their behavior toward one another changes.",
+              "why": "This reverses the order. Contact changes the behavior first, and the locusts fly later."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "Put the events in order: rain, more plants, more locusts, dry land, crowding, new behavior, marching, and flight. Only one choice keeps this order.",
+          "evidence": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p02",
+      "title": "Lessons Without a Name",
+      "topic": "Literature and literary criticism",
+      "subject": "The early British novel",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "When novels began to win a wide readership in eighteenth-century Britain, moralists complained that they were frivolous at best and corrupting at worst, and many novelists answered by promising instruction: their prefaces assured readers that virtue would be rewarded and vice exposed."
+        },
+        {
+          "id": "s2",
+          "text": "Such prefaces have been read as artful cover, a respectable label pasted on a product that was sold for its pleasures."
+        },
+        {
+          "id": "s3",
+          "text": "There is something to this, since the scenes of vice are often livelier than the lessons drawn from them."
+        },
+        {
+          "id": "s4",
+          "text": "But the view assumes that a didactic purpose and a pleasurable one must compete, as if any page that entertained had thereby ceased to teach."
+        },
+        {
+          "id": "s5",
+          "text": "The best of these novels suggest otherwise."
+        },
+        {
+          "id": "s6",
+          "text": "Their plots, however contrived, place readers in the position of judging characters on incomplete evidence, of trusting the wrong person and being made to regret it; the lesson lies not in the maxim at the end of the chapter but in the experience of having been mistaken."
+        },
+        {
+          "id": "s7",
+          "text": "The distance between such plots and such prefaces underscores, then, less the hypocrisy of the novelists than their difficulty in explaining, in the only vocabulary the moralists would accept, a kind of teaching that had no name."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "frivolous",
+          "form": "frivolous",
+          "sentence": "s1",
+          "partOfSpeech": "adjective",
+          "meaning": "silly and not serious",
+          "clue": "It is the complaint of moralists, and the novelists answer it with a promise of \"instruction\".",
+          "otherMeaning": "of a lawsuit: without a sound basis"
+        },
+        {
+          "word": "artful",
+          "form": "artful",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "clever in a way that deceives",
+          "clue": "It describes a \"cover\" and a \"label\" that hide the real product.",
+          "otherMeaning": "showing skill or taste"
+        },
+        {
+          "word": "label",
+          "form": "label",
+          "sentence": "s2",
+          "partOfSpeech": "noun",
+          "meaning": "a name or description that is put on something",
+          "clue": "It is \"pasted on a product\".",
+          "otherMeaning": "verb: to describe a person or thing with one word"
+        },
+        {
+          "word": "didactic",
+          "form": "didactic",
+          "sentence": "s4",
+          "partOfSpeech": "adjective",
+          "meaning": "meant to teach",
+          "clue": "The end of the sentence replaces it with \"to teach\".",
+          "otherMeaning": "too eager to teach or lecture"
+        },
+        {
+          "word": "contrive",
+          "form": "contrived",
+          "sentence": "s6",
+          "partOfSpeech": "adjective",
+          "meaning": "artificial, too cleverly arranged",
+          "clue": "\"However\" shows that it is a fault that the author admits in the plots.",
+          "otherMeaning": "verb: planned in a clever way"
+        },
+        {
+          "word": "maxim",
+          "form": "maxim",
+          "sentence": "s6",
+          "partOfSpeech": "noun",
+          "meaning": "a short sentence that gives advice",
+          "clue": "It comes \"at the end of the chapter\" and states a lesson."
+        },
+        {
+          "word": "underscore",
+          "form": "underscores",
+          "sentence": "s7",
+          "partOfSpeech": "verb",
+          "meaning": "shows clearly, emphasizes",
+          "clue": "The subject is a \"distance\" that the reader can see, and the object is the fact that it makes clear.",
+          "otherMeaning": "to draw a line under a word"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p02-q1",
+          "format": "single",
+          "skill": "Inference",
+          "difficulty": "Medium",
+          "prompt": "The author's principal objection to the view described in the second sentence is that it",
+          "options": [
+            {
+              "id": "a",
+              "text": "sets against each other two aims that can be achieved together"
+            },
+            {
+              "id": "b",
+              "text": "overlooks the fact that scenes of vice were often livelier than the lessons",
+              "why": "The author uses this fact to support the view in sentence 3, so it is not an objection."
+            },
+            {
+              "id": "c",
+              "text": "accepts the moralists' claim that novels had a harmful effect on readers",
+              "why": "The moralists make this claim in sentence 1. The view in sentence 2 is about the honesty of the prefaces."
+            },
+            {
+              "id": "d",
+              "text": "fails to recognize that novelists wished to sell their books",
+              "why": "The view says that the product \"was sold for its pleasures\", so it recognizes this wish."
+            },
+            {
+              "id": "e",
+              "text": "judges early novels by standards of plot that developed only later",
+              "why": "The passage does not mention later standards of plot."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "Sentence 4 names the false assumption: teaching and pleasure \"must compete\". Sentence 6 shows that one experience can entertain readers and teach them.",
+          "evidence": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "id": "common-1-p02-q2",
+          "format": "single",
+          "skill": "Function of a sentence",
+          "difficulty": "Medium",
+          "prompt": "The third sentence (\"There is something to this ... from them\") serves primarily to",
+          "options": [
+            {
+              "id": "a",
+              "text": "introduce evidence that settles the dispute between moralists and novelists",
+              "why": "Nothing is settled here. The argument turns in the next sentence with \"But\"."
+            },
+            {
+              "id": "b",
+              "text": "explain why the prefaces failed to persuade the moralists",
+              "why": "The passage does not say whether the moralists were persuaded."
+            },
+            {
+              "id": "c",
+              "text": "restate the complaint that moralists had made about novels",
+              "why": "The complaint is that novels were silly or harmful. This sentence supports a view about the prefaces."
+            },
+            {
+              "id": "d",
+              "text": "introduce the author's own account of how novels teach",
+              "why": "The author's account begins later, in sentence 5. This sentence supports the opposite view."
+            },
+            {
+              "id": "e",
+              "text": "concede a point in favor of a view that the author goes on to challenge"
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "\"There is something to this\" admits that a view is partly right. The \"But\" that follows shows that the author does not accept all of it. This pattern is a concession.",
+          "evidence": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "id": "common-1-p02-q3",
+          "format": "multiple",
+          "skill": "Explicit information",
+          "difficulty": "Medium",
+          "prompt": "According to the author, the best of the novels discussed teach by which of the following means? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Leading readers to form judgments that prove to be wrong",
+              "why": "Sentence 6 says that readers trust the wrong person, and that the lesson is the experience of the mistake."
+            },
+            {
+              "id": "b",
+              "text": "Attaching explicit moral statements to the events of the plot",
+              "why": "Sentence 6 rejects this: the lesson is \"not in the maxim at the end of the chapter\"."
+            },
+            {
+              "id": "c",
+              "text": "Requiring readers to assess characters without complete information",
+              "why": "Sentence 6 says that readers judge characters \"on incomplete evidence\"."
+            }
+          ],
+          "correct": [
+            "a",
+            "c"
+          ],
+          "explanation": "Sentence 6 has the pattern \"not in X but in Y\". The wrong judgments and the incomplete evidence belong to Y. The explicit moral statements belong to X.",
+          "evidence": [
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p03",
+      "title": "A Fraction of a Second",
+      "topic": "Sociology and anthropology",
+      "subject": "Conversation",
+      "difficulty": "Easy",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Conversations between strangers can go wrong even when every word is understood."
+        },
+        {
+          "id": "s2",
+          "text": "Communities differ in how long a silence may last before someone feels obliged to fill it, and these habits are learned so early that speakers seldom notice them."
+        },
+        {
+          "id": "s3",
+          "text": "A person used to short pauses hears a long one as an invitation, speaks again, and so never leaves the gap for which the other is waiting."
+        },
+        {
+          "id": "s4",
+          "text": "Each then misconstrues the other: the volubility of the first looks like aggression, and the silence of the second looks haughty or dull."
+        },
+        {
+          "id": "s5",
+          "text": "Neither is being maladroit by the standards of home."
+        },
+        {
+          "id": "s6",
+          "text": "An unfamiliar word is easily noticed and can be discussed, but a difference of a fraction of a second registers only as a vague impression of the other person's character."
+        },
+        {
+          "id": "s7",
+          "text": "What is really a matter of timing is thus taken for a matter of temperament."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "misconstrue",
+          "form": "misconstrues",
+          "sentence": "s4",
+          "partOfSpeech": "verb",
+          "meaning": "understands in the wrong way",
+          "clue": "The rest of the sentence gives two wrong judgments, and the last sentence repeats the idea with \"taken for\"."
+        },
+        {
+          "word": "volubility",
+          "form": "volubility",
+          "sentence": "s4",
+          "partOfSpeech": "noun",
+          "meaning": "the habit of talking a lot",
+          "clue": "It belongs to the person who \"speaks again\", and the sentence contrasts it with \"silence\"."
+        },
+        {
+          "word": "haughty",
+          "form": "haughty",
+          "sentence": "s4",
+          "partOfSpeech": "adjective",
+          "meaning": "proud, as if better than other people",
+          "clue": "It is a wrong, negative judgment about a person who stays silent."
+        },
+        {
+          "word": "maladroit",
+          "form": "maladroit",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "clumsy in dealing with people",
+          "clue": "\"By the standards of home\" shows that the word is about social skill.",
+          "otherMeaning": "clumsy in movement"
+        },
+        {
+          "word": "register",
+          "form": "registers",
+          "sentence": "s6",
+          "partOfSpeech": "verb",
+          "meaning": "is noticed",
+          "clue": "The sentence contrasts it with \"is easily noticed\", and the result is an \"impression\".",
+          "otherMeaning": "noun: a level or style of language"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p03-q1",
+          "format": "single",
+          "skill": "Main idea",
+          "difficulty": "Easy",
+          "prompt": "Which of the following best states the main idea of the passage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Habits of speech that are learned early in life cannot later be changed.",
+              "why": "The passage says that people seldom notice the habits. It does not say that change is impossible."
+            },
+            {
+              "id": "b",
+              "text": "Speakers from different communities should learn to leave longer pauses.",
+              "why": "The passage explains a problem. It does not give advice."
+            },
+            {
+              "id": "c",
+              "text": "Unnoticed habits of timing can lead speakers to misjudge one another."
+            },
+            {
+              "id": "d",
+              "text": "People who talk a great deal are less attentive to others than people who are quiet.",
+              "why": "This is close to the wrong judgment that the passage describes."
+            },
+            {
+              "id": "e",
+              "text": "Misunderstandings between strangers arise chiefly from differences in vocabulary.",
+              "why": "Sentence 1 says that problems occur \"even when every word is understood\"."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "The last sentence gives the main idea: people take \"a matter of timing\" for \"a matter of temperament\". The other sentences explain how this happens.",
+          "evidence": [
+            "s2",
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p03-q2",
+          "format": "single",
+          "skill": "Vocabulary in context",
+          "difficulty": "Medium",
+          "prompt": "In the context in which it appears, \"registers\" most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "is measured",
+              "why": "An instrument can register a time, but here the result is only \"a vague impression\"."
+            },
+            {
+              "id": "b",
+              "text": "is perceived"
+            },
+            {
+              "id": "c",
+              "text": "is remembered",
+              "why": "The sentence is about how people notice the difference, not about memory."
+            },
+            {
+              "id": "d",
+              "text": "is expressed",
+              "why": "The speakers do not express the difference. They only feel it."
+            },
+            {
+              "id": "e",
+              "text": "is enrolled",
+              "why": "This is the meaning for an official list, which does not fit a difference in time."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "The sentence contrasts something that is \"easily noticed\" with something that arrives only as an \"impression\". Both parts are about how a person notices something.",
+          "evidence": [
+            "s6"
+          ]
+        },
+        {
+          "id": "common-1-p03-q3",
+          "format": "single",
+          "skill": "Cause and effect",
+          "difficulty": "Easy",
+          "prompt": "According to the passage, a person used to short pauses may continue to speak because that person",
+          "options": [
+            {
+              "id": "a",
+              "text": "has noticed that the other follows different habits",
+              "why": "Sentence 2 says that speakers seldom notice these habits."
+            },
+            {
+              "id": "b",
+              "text": "regards a long speech as a mark of good manners",
+              "why": "The passage does not mention this belief."
+            },
+            {
+              "id": "c",
+              "text": "takes the other's silence as a signal to go on"
+            },
+            {
+              "id": "d",
+              "text": "has concluded that the other is proud or dull",
+              "why": "This judgment is a result of the pattern, not its cause."
+            },
+            {
+              "id": "e",
+              "text": "wishes to hide a failure to understand the other",
+              "why": "Sentence 1 says that every word can be understood."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "Sentence 3 gives the cause: the person \"hears a long one as an invitation\". The judgments in sentence 4 come later.",
+          "evidence": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p04",
+      "title": "What a Chorus Can Prove",
+      "topic": "History and civilization",
+      "subject": "Popular culture and war",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The word \"jingoism\" comes from a British music-hall song of the late 1870s, whose chorus boasted that the country had the ships, the men, and the money to fight if it chose."
+        },
+        {
+          "id": "s2",
+          "text": "Because the song was wildly popular, it is easy to treat it as a window on the mood of the working public, proof that ordinary Britons had been galvanized by the prospect of a war with Russia."
+        },
+        {
+          "id": "s3",
+          "text": "The inference deserves caution."
+        },
+        {
+          "id": "s4",
+          "text": "A chorus is sung for many reasons, among them the pleasure of singing it, and enthusiasm in a theater on a Saturday night may be as transient as the evening itself."
+        },
+        {
+          "id": "s5",
+          "text": "Nor were the halls the only places in which people gathered: meetings were also held in favor of peace, though they left behind no tune that anyone remembers."
+        },
+        {
+          "id": "s6",
+          "text": "Still, to replace the picture of a warlike public with one of general apathy would repeat the error in reverse."
+        },
+        {
+          "id": "s7",
+          "text": "Songs that flatter an audience betray something about what that audience is willing to hear, even when they say little about what it is willing to do."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "jingoism",
+          "form": "jingoism",
+          "sentence": "s1",
+          "partOfSpeech": "noun",
+          "meaning": "aggressive love of one's country, with a wish to fight",
+          "clue": "The song boasts of ships, men, and money for a war."
+        },
+        {
+          "word": "galvanize",
+          "form": "galvanized",
+          "sentence": "s2",
+          "partOfSpeech": "verb",
+          "meaning": "excited into action or strong feeling",
+          "clue": "The cause is \"the prospect of a war\", and sentence 6 contrasts the idea with apathy.",
+          "otherMeaning": "to coat iron or steel with zinc"
+        },
+        {
+          "word": "transient",
+          "form": "transient",
+          "sentence": "s4",
+          "partOfSpeech": "adjective",
+          "meaning": "lasting only a short time",
+          "clue": "The sentence compares it with one evening.",
+          "otherMeaning": "noun: a person who stays in a place for only a short time"
+        },
+        {
+          "word": "apathy",
+          "form": "apathy",
+          "sentence": "s6",
+          "partOfSpeech": "noun",
+          "meaning": "a lack of interest",
+          "clue": "It is the reverse of \"a warlike public\"."
+        },
+        {
+          "word": "betray",
+          "form": "betray",
+          "sentence": "s7",
+          "partOfSpeech": "verb",
+          "meaning": "to show something without meaning to",
+          "clue": "\"Say little about\" is its opposite in the second half of the sentence.",
+          "otherMeaning": "to be disloyal to someone"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p04-q1",
+          "format": "single",
+          "skill": "Vocabulary in context",
+          "difficulty": "Easy",
+          "prompt": "In the context in which it appears, \"betray\" most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "deceive",
+              "why": "This is close to the disloyal meaning. The sentence is about what songs show."
+            },
+            {
+              "id": "b",
+              "text": "disclose"
+            },
+            {
+              "id": "c",
+              "text": "exaggerate",
+              "why": "The sentence does not say that the songs make a feeling larger than it is."
+            },
+            {
+              "id": "d",
+              "text": "abandon",
+              "why": "This belongs to the meaning \"be disloyal to\", but a song cannot be disloyal to \"something about\" an audience."
+            },
+            {
+              "id": "e",
+              "text": "contradict",
+              "why": "The songs flatter the audience, so they do not go against it."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "The sentence contrasts \"betray something about\" with \"say little about\". The first phrase must then mean \"show something about\".",
+          "evidence": [
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p04-q2",
+          "format": "single",
+          "skill": "Underlying assumption",
+          "difficulty": "Medium",
+          "prompt": "The inference described in the second sentence depends on the assumption that",
+          "options": [
+            {
+              "id": "a",
+              "text": "the author of the song hoped to influence British foreign policy",
+              "why": "The inference is about the public. The intention of the writer does not matter to it."
+            },
+            {
+              "id": "b",
+              "text": "working people attended music halls more often than other Britons did",
+              "why": "The inference needs working people in the halls, but it does not need them to attend more than others."
+            },
+            {
+              "id": "c",
+              "text": "popular enthusiasm for a war usually leads a government to begin one",
+              "why": "The inference is about a mood, not about what the government did."
+            },
+            {
+              "id": "d",
+              "text": "government ministers paid attention to the songs that were popular",
+              "why": "The inference is about the mood of the public. What the ministers noticed does not matter to it."
+            },
+            {
+              "id": "e",
+              "text": "people who enjoy a song tend to share the sentiments that it expresses"
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "The argument goes from \"the song was popular\" to \"the public wanted war\". It needs a link between liking a song and agreeing with it. Sentence 4 attacks exactly this link.",
+          "evidence": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "id": "common-1-p04-q3",
+          "format": "single",
+          "skill": "Function of a sentence",
+          "difficulty": "Medium",
+          "prompt": "The author mentions meetings held in favor of peace primarily to",
+          "options": [
+            {
+              "id": "a",
+              "text": "establish that opponents of the war outnumbered its supporters",
+              "why": "The author gives no numbers, and sentence 6 warns against the opposite error."
+            },
+            {
+              "id": "b",
+              "text": "explain why the country did not in the end go to war with Russia",
+              "why": "The passage does not discuss how the crisis ended."
+            },
+            {
+              "id": "c",
+              "text": "show that political meetings attracted larger audiences than theaters did",
+              "why": "The passage does not compare the size of the audiences."
+            },
+            {
+              "id": "d",
+              "text": "suggest that what is remembered may not represent opinion fully"
+            },
+            {
+              "id": "e",
+              "text": "argue that the song changed the minds of people who had favored peace",
+              "why": "The passage does not say that anyone changed an opinion."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "The important detail is that the meetings \"left behind no tune that anyone remembers\". The song survived in memory and the meetings did not, so memory alone gives only part of the picture.",
+          "evidence": [
+            "s5"
+          ]
+        },
+        {
+          "id": "common-1-p04-q4",
+          "format": "single",
+          "skill": "Author's attitude or tone",
+          "difficulty": "Medium",
+          "prompt": "The author's attitude toward the use of popular songs as historical evidence is best described as",
+          "options": [
+            {
+              "id": "a",
+              "text": "qualified acceptance"
+            },
+            {
+              "id": "b",
+              "text": "reluctant admiration",
+              "why": "The author judges what songs can prove. The passage does not praise the songs."
+            },
+            {
+              "id": "c",
+              "text": "complete distrust",
+              "why": "The last sentence says that songs do show something about an audience."
+            },
+            {
+              "id": "d",
+              "text": "open enthusiasm",
+              "why": "The author asks for \"caution\" and gives reasons for it."
+            },
+            {
+              "id": "e",
+              "text": "mild amusement",
+              "why": "The passage treats the question seriously and makes no joke of it."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "The author warns against a quick inference in sentences 3 to 5. The last sentence then says what songs can show and what they cannot. This is acceptance with limits.",
+          "evidence": [
+            "s3",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p05",
+      "title": "The Color of Marble",
+      "topic": "Art and culture",
+      "subject": "Ancient sculpture",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The sculptors of ancient Greece commonly painted their marble, and traces of pigment can still be detected on many surviving figures."
+        },
+        {
+          "id": "s2",
+          "text": "Over the centuries burial and weather removed most of the color, and the fastidious cleaning of later owners sometimes removed what remained."
+        },
+        {
+          "id": "s3",
+          "text": "By the time the sculptors of the Renaissance began to study ancient statues in earnest, the stone they saw was largely bare, and they seem to have misconstrued its bareness as a choice."
+        },
+        {
+          "id": "s4",
+          "text": "Their own figures, carved in unpainted marble, paid homage to a preference that the Greeks had not held."
+        },
+        {
+          "id": "s5",
+          "text": "In the eighteenth century admirers of antiquity went further, finding in the pale, austere surface the expression of an entire aesthetic, one that valued form above ornament and restraint above display."
+        },
+        {
+          "id": "s6",
+          "text": "What had begun as an effect of time thus became a principle of taste, and generations of museum visitors learned from it what a classical statue was supposed to look like."
+        },
+        {
+          "id": "s7",
+          "text": "When scholars later produced painted reconstructions, many viewers found the colors garish or superfluous, a response that says little about ancient sculpture and a great deal about the education of the modern eye."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "fastidious",
+          "form": "fastidious",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "very careful about cleanliness",
+          "clue": "It describes \"cleaning\" that removed even the last color.",
+          "otherMeaning": "hard to please"
+        },
+        {
+          "word": "misconstrue",
+          "form": "misconstrued",
+          "sentence": "s3",
+          "partOfSpeech": "verb",
+          "meaning": "understood in the wrong way",
+          "clue": "The stone was bare by accident, but the sculptors saw \"a choice\"."
+        },
+        {
+          "word": "austere",
+          "form": "austere",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "very plain, without decoration",
+          "clue": "It describes a \"pale\" surface that people connected with \"restraint\".",
+          "otherMeaning": "of a person: severe or strict"
+        },
+        {
+          "word": "aesthetic",
+          "form": "aesthetic",
+          "sentence": "s5",
+          "partOfSpeech": "noun",
+          "meaning": "a set of ideas about what is beautiful, which guides artists",
+          "clue": "The next words explain it: it \"valued form above ornament\".",
+          "otherMeaning": "adjective: about beauty or art"
+        },
+        {
+          "word": "superfluous",
+          "form": "superfluous",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "more than is needed",
+          "clue": "It describes colors that viewers think a statue does not need."
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p05-q1",
+          "format": "single",
+          "skill": "Function of a detail",
+          "difficulty": "Medium",
+          "prompt": "The author mentions the response of viewers to painted reconstructions primarily to",
+          "options": [
+            {
+              "id": "a",
+              "text": "offer evidence that Greek artists regarded color as inferior to form",
+              "why": "The first sentence says that Greek artists commonly used color."
+            },
+            {
+              "id": "b",
+              "text": "suggest that the reconstructions exaggerate the brightness of ancient colors",
+              "why": "The viewers find the colors garish, but the author does not say that the colors are wrong."
+            },
+            {
+              "id": "c",
+              "text": "recommend that museums display ancient statues without color",
+              "why": "The author explains a response and gives no advice to museums."
+            },
+            {
+              "id": "d",
+              "text": "illustrate the lasting influence of a taste formed after antiquity"
+            },
+            {
+              "id": "e",
+              "text": "show that untrained viewers judge sculpture less accurately than scholars do",
+              "why": "The author explains where the response comes from. The passage does not rank viewers and scholars."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "The last sentence says that the response shows \"the education of the modern eye\". That education is the principle of taste in sentence 6, which developed long after the Greeks.",
+          "evidence": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p05-q2",
+          "format": "single",
+          "skill": "Inference",
+          "difficulty": "Medium",
+          "prompt": "The passage suggests that the unpainted figures of Renaissance sculptors",
+          "options": [
+            {
+              "id": "a",
+              "text": "persuaded later owners to clean the color from ancient statues",
+              "why": "The passage does not connect these figures with the cleaning."
+            },
+            {
+              "id": "b",
+              "text": "were later painted by owners who thought them too plain",
+              "why": "The passage describes owners who cleaned ancient statues. It does not mention owners who painted new ones."
+            },
+            {
+              "id": "c",
+              "text": "were carved in deliberate opposition to the taste of their time",
+              "why": "The sculptors wanted to follow the ancients. The passage does not mention opposition."
+            },
+            {
+              "id": "d",
+              "text": "showed that their makers had noticed pigment on ancient stone",
+              "why": "The sculptors saw stone that was \"largely bare\" and took this for a choice."
+            },
+            {
+              "id": "e",
+              "text": "imitated a feature that ancient sculptors had not intended"
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "Sentence 2 says that time and cleaning removed the color. Sentences 3 and 4 say that the sculptors took the result for a choice and paid \"homage\" to it. They thus imitated something that the Greeks did not plan.",
+          "evidence": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "id": "common-1-p05-q3",
+          "format": "multiple",
+          "skill": "Inference",
+          "difficulty": "Hard",
+          "prompt": "Which of the following can be inferred from the passage? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The belief that bare marble expressed a Greek ideal took shape in more than one stage.",
+              "why": "Sentence 3 describes a first stage in the Renaissance, and sentence 5 says that later admirers \"went further\"."
+            },
+            {
+              "id": "b",
+              "text": "Some modern viewers judge ancient sculpture by a standard that is more recent than the sculpture.",
+              "why": "Sentences 6 and 7 say that a later principle of taste taught viewers what to expect."
+            },
+            {
+              "id": "c",
+              "text": "Human action was partly responsible for the loss of color from some ancient statues.",
+              "why": "Sentence 2 names the cleaning by later owners as one cause."
+            }
+          ],
+          "correct": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explanation": "Compare each choice with the text on its own. In this format, all three choices can be correct. The passage follows the history in order, and each choice belongs to a different part of it.",
+          "evidence": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p06",
+      "title": "Reasons and Records",
+      "topic": "Technology and artificial intelligence",
+      "subject": "Automated decisions",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Demands that automated decisions be made transparent usually rest on a comparison with human judgment."
+        },
+        {
+          "id": "s2",
+          "text": "A loan officer can be asked for reasons; a statistical model, whose output depends on myriad small adjustments that no one chose individually, may remain opaque even to its designers."
+        },
+        {
+          "id": "s3",
+          "text": "But the comparison flatters the officer."
+        },
+        {
+          "id": "s4",
+          "text": "People asked to explain a decision can supply, without any intention to deceive, reasons that sound plausible but played little part in it."
+        },
+        {
+          "id": "s5",
+          "text": "This does not make the model preferable: it is no more disinterested than the records on which it was trained, and a prejudice learned from old decisions may be harder to notice when it arrives in the form of a number."
+        },
+        {
+          "id": "s6",
+          "text": "It does suggest that our enthusiasm for explanations should be tempered by some thought about what they are for."
+        },
+        {
+          "id": "s7",
+          "text": "If the aim is to learn whether a procedure treats similar cases alike, then a record of its decisions, which can be tested, may serve better than an account of its reasons, which can only be believed."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "myriad",
+          "form": "myriad",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "very many, too many to count",
+          "clue": "There are so many that \"no one chose\" them individually.",
+          "otherMeaning": "noun: a very large number of things"
+        },
+        {
+          "word": "opaque",
+          "form": "opaque",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "hard to understand",
+          "clue": "It is the opposite of \"transparent\" in the first sentence, and the officer \"can be asked for reasons\".",
+          "otherMeaning": "not letting light pass through"
+        },
+        {
+          "word": "disinterested",
+          "form": "disinterested",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "fair, without a bias",
+          "clue": "The next clause describes \"a prejudice\" that the model learned."
+        },
+        {
+          "word": "tempered",
+          "form": "tempered",
+          "sentence": "s6",
+          "partOfSpeech": "verb",
+          "meaning": "made less strong by something else",
+          "clue": "\"Some thought\" balances \"our enthusiasm\".",
+          "otherMeaning": "adjective, of metal or glass: hardened by heating and cooling"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p06-q1",
+          "format": "single",
+          "skill": "Inference",
+          "difficulty": "Medium",
+          "prompt": "In saying that the comparison \"flatters the officer,\" the author means that it",
+          "options": [
+            {
+              "id": "a",
+              "text": "overstates the ability of people to explain their decisions"
+            },
+            {
+              "id": "b",
+              "text": "assumes that people make fewer errors than statistical models do",
+              "why": "The passage does not compare the number of errors."
+            },
+            {
+              "id": "c",
+              "text": "ignores the dishonesty with which people defend their decisions",
+              "why": "Sentence 4 says the opposite: they have no \"intention to deceive\"."
+            },
+            {
+              "id": "d",
+              "text": "implies that people are less prejudiced in their decisions than they really are",
+              "why": "The comparison is about reasons. Prejudice appears only later, in the discussion of the model."
+            },
+            {
+              "id": "e",
+              "text": "treats people as though they had designed the procedures that they follow",
+              "why": "The designers in the passage belong to the model, not to the officer."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "To flatter is to make a person seem better than the truth. The next sentence shows the truth: people can give reasons that \"played little part\" in the decision. The comparison thus gives people too much credit for their explanations.",
+          "evidence": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "id": "common-1-p06-q2",
+          "format": "single",
+          "skill": "Strengthening or weakening",
+          "difficulty": "Hard",
+          "prompt": "Which of the following, if true, would most strengthen the claim made in the final sentence?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Applicants report greater satisfaction when they are given a reason for a decision.",
+              "why": "Satisfaction is a different aim. The claim is about whether similar cases receive similar treatment."
+            },
+            {
+              "id": "b",
+              "text": "The designers of some models can now describe in general terms how the models work.",
+              "why": "Better explanations of models do not show that records are the better test."
+            },
+            {
+              "id": "c",
+              "text": "A review of past decisions revealed unequal treatment that the stated reasons had hidden."
+            },
+            {
+              "id": "d",
+              "text": "Models trained on recent records reach different decisions from models trained on old ones.",
+              "why": "This shows that the training records matter. It does not compare records of decisions with accounts of reasons."
+            },
+            {
+              "id": "e",
+              "text": "Officers who must write down their reasons take longer to reach a decision.",
+              "why": "Speed has no connection with equal treatment."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "The claim is that records find unequal treatment better than reasons do. The correct choice is a case in which the record showed the problem and the reasons did not.",
+          "evidence": [
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p06-q3",
+          "format": "sentence",
+          "skill": "Argument structure",
+          "difficulty": "Medium",
+          "prompt": "Select the sentence in which the author guards against a conclusion that a reader might draw from the criticism of human judgment.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence introduces the comparison."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence gives the details of the comparison."
+            },
+            {
+              "id": "s3",
+              "why": "This sentence begins the criticism of human judgment."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence is the criticism of human judgment."
+            },
+            {
+              "id": "s6",
+              "why": "This sentence gives a conclusion that the author accepts."
+            },
+            {
+              "id": "s7",
+              "why": "This sentence develops the author's own proposal."
+            }
+          ],
+          "correct": [
+            "s5"
+          ],
+          "explanation": "After criticism of people, a reader can conclude that the model is better. Sentence 5 stops that conclusion with \"This does not make the model preferable\".",
+          "evidence": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p07",
+      "title": "Two Predictions",
+      "topic": "Scientific discoveries",
+      "subject": "History of astronomy",
+      "difficulty": "Hard",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "By the 1840s the planet Uranus had strayed from its predicted path by an amount too large to ignore, and the leading explanations were that Newton's law of gravitation failed at great distances or that something unseen was disturbing the planet."
+        },
+        {
+          "id": "s2",
+          "text": "Urbain Le Verrier took the second course: he posited an unknown planet and calculated where it must lie, and in 1846 observers found Neptune close to the place he had named."
+        },
+        {
+          "id": "s3",
+          "text": "When Mercury too proved aberrant, its orbit shifting slightly faster than theory allowed, the now eminent astronomer reasoned in the same way and proposed that unseen matter lay nearer the Sun."
+        },
+        {
+          "id": "s4",
+          "text": "No such matter was ever confirmed, and in 1915 Einstein's general theory of relativity accounted for the discrepancy without it."
+        },
+        {
+          "id": "s5",
+          "text": "The episode is often told as a parable, in which the first prediction displays prescience and the second a staunch Newtonian's refusal to learn."
+        },
+        {
+          "id": "s6",
+          "text": "This version confounds the quality of an inference with its outcome."
+        },
+        {
+          "id": "s7",
+          "text": "In both cases Le Verrier left a well-tested law untouched and added something unseen to the heavens, on the evidence available to him the more parsimonious course; a new theory of gravity, proposed to remove one small anomaly, would have seemed extravagant."
+        },
+        {
+          "id": "s8",
+          "text": "The difference between Mercury and Uranus lay not in the reasoning but in the sky."
+        },
+        {
+          "id": "s9",
+          "text": "If there is a lesson here, it concerns method rather than stubbornness: a strategy may be sound, and may even have succeeded brilliantly, without any guarantee that the next case will resemble the last."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "posit",
+          "form": "posited",
+          "sentence": "s2",
+          "partOfSpeech": "verb",
+          "meaning": "assumed that something exists, as the basis of an argument",
+          "clue": "He does this with an \"unknown\" planet, before anyone finds it."
+        },
+        {
+          "word": "aberrant",
+          "form": "aberrant",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "different from what theory predicts",
+          "clue": "The next words explain it: the orbit shifted \"faster than theory allowed\"."
+        },
+        {
+          "word": "eminent",
+          "form": "eminent",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "famous and respected in a profession",
+          "clue": "The word \"now\" points back to his success with Neptune."
+        },
+        {
+          "word": "prescience",
+          "form": "prescience",
+          "sentence": "s5",
+          "partOfSpeech": "noun",
+          "meaning": "the ability to know what will happen",
+          "clue": "It describes a prediction that proved correct."
+        },
+        {
+          "word": "staunch",
+          "form": "staunch",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "firm and loyal in support of something",
+          "clue": "It describes a follower of Newton who refuses to change.",
+          "otherMeaning": "verb: to stop the flow of a liquid"
+        },
+        {
+          "word": "confound",
+          "form": "confounds",
+          "sentence": "s6",
+          "partOfSpeech": "verb",
+          "meaning": "fails to see the difference between two things",
+          "clue": "The pattern is \"confounds X with Y\", and X and Y are different things.",
+          "otherMeaning": "to surprise and confuse someone; to prove a theory wrong"
+        },
+        {
+          "word": "parsimonious",
+          "form": "parsimonious",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "using as few new assumptions as possible",
+          "clue": "The sentence contrasts it with \"extravagant\" and describes a course that left the old law \"untouched\".",
+          "otherMeaning": "not willing to spend money"
+        },
+        {
+          "word": "anomaly",
+          "form": "anomaly",
+          "sentence": "s7",
+          "partOfSpeech": "noun",
+          "meaning": "something unusual that does not fit the pattern",
+          "clue": "A new theory is \"proposed to remove\" it, so it is a problem for the old theory."
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p07-q1",
+          "format": "single",
+          "skill": "Inference",
+          "difficulty": "Hard",
+          "prompt": "The passage suggests that the author objects to the \"parable\" primarily because it",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignores a difference in accuracy between the calculations for the two planets",
+              "why": "The author says that the reasoning was the same, and does not mention a difference in accuracy."
+            },
+            {
+              "id": "b",
+              "text": "judges how reasonable a prediction was by whether the prediction proved correct"
+            },
+            {
+              "id": "c",
+              "text": "credits Le Verrier with a discovery that was chiefly the work of other observers",
+              "why": "Observers did find Neptune, but the author does not complain about who receives the credit."
+            },
+            {
+              "id": "d",
+              "text": "presents the replacement of Newton's law as sudden when it was in fact gradual",
+              "why": "The passage does not discuss how quickly the law was replaced."
+            },
+            {
+              "id": "e",
+              "text": "assumes that Le Verrier concealed evidence that Newton's law was false",
+              "why": "The parable accuses him of a refusal to learn. It does not accuse him of dishonesty."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "Sentence 6 gives the objection: the parable does not separate \"the quality of an inference\" from \"its outcome\". The correct choice says the same thing in other words.",
+          "evidence": [
+            "s5",
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "id": "common-1-p07-q2",
+          "format": "single",
+          "skill": "Vocabulary in context",
+          "difficulty": "Medium",
+          "prompt": "In the context in which it appears, \"confounds\" most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "perplexes",
+              "why": "This is a common meaning of the word, but a version of a story cannot perplex \"quality\"."
+            },
+            {
+              "id": "b",
+              "text": "condemns",
+              "why": "The parable does criticize the second prediction, but this word does not fit the pattern \"X with Y\"."
+            },
+            {
+              "id": "c",
+              "text": "contrasts",
+              "why": "This is the opposite. The complaint is that the parable does not see a contrast."
+            },
+            {
+              "id": "d",
+              "text": "conflates"
+            },
+            {
+              "id": "e",
+              "text": "refutes",
+              "why": "The word can mean \"proves wrong\", but the pattern \"with its outcome\" does not fit that meaning."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "\"Confounds X with Y\" means \"treats X and Y as the same thing\". The rest of the passage separates the quality of the reasoning from its result, so the author complains that the parable joined them.",
+          "evidence": [
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "id": "common-1-p07-q3",
+          "format": "multiple",
+          "skill": "Logical relationship",
+          "difficulty": "Hard",
+          "prompt": "The author suggests which of the following about Le Verrier's two proposals? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The difference in their results could not have been foreseen from the reasoning alone.",
+              "why": "Sentence 8 says that the difference was not in the reasoning but only in the sky."
+            },
+            {
+              "id": "b",
+              "text": "Each preserved an established law by supposing that something unobserved existed.",
+              "why": "Sentence 7 says that in both cases he left the law untouched and added something unseen."
+            },
+            {
+              "id": "c",
+              "text": "Each was reasonable in light of what was known when it was made.",
+              "why": "Sentence 7 calls the course the simpler one \"on the evidence available to him\"."
+            }
+          ],
+          "correct": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explanation": "The author treats the two proposals as equal in method and different only in result. Each choice states one part of that view, so all three are correct.",
+          "evidence": [
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "id": "common-1-p07-q4",
+          "format": "single",
+          "skill": "Strengthening or weakening",
+          "difficulty": "Hard",
+          "prompt": "Which of the following, if true, would most weaken the author's defense of the proposal about Mercury?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Several astronomers reported an object near the Sun, but no one was able to repeat their observations.",
+              "why": "This agrees with the passage, which says that nothing was confirmed. It does not show that the proposal was unreasonable when he made it."
+            },
+            {
+              "id": "b",
+              "text": "Observations available to him had already ruled out enough matter near the Sun to disturb Mercury's orbit."
+            },
+            {
+              "id": "c",
+              "text": "The discrepancy in the orbit of Mercury was far smaller than the discrepancy in the orbit of Uranus.",
+              "why": "A small discrepancy supports the author, who says that a new theory for \"one small anomaly\" would have seemed extravagant."
+            },
+            {
+              "id": "d",
+              "text": "Einstein began to develop his theory for reasons that had little to do with the orbit of Mercury.",
+              "why": "The origin of a later theory does not change the quality of the earlier reasoning."
+            },
+            {
+              "id": "e",
+              "text": "Another astronomer had independently calculated a position for Neptune at about the same time.",
+              "why": "This is about the first proposal and about credit, not about the proposal for Mercury."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "The defense depends on the phrase \"on the evidence available to him\". A fact that weakens it must show that the evidence at that time was already against the proposal.",
+          "evidence": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p08",
+      "title": "Civility and Its Critics",
+      "topic": "Philosophy and ethics",
+      "subject": "Ethics of public debate",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Appeals for civility in public debate seem to ask little of anyone, since no one, presumably, is harmed by good manners."
+        },
+        {
+          "id": "s2",
+          "text": "Skeptics answer that the appeal is seldom neutral."
+        },
+        {
+          "id": "s3",
+          "text": "The standards of decorous speech are set by those who are already comfortable, and a restive minority that raises its voice can be dismissed for its tone before its complaint has been heard."
+        },
+        {
+          "id": "s4",
+          "text": "On this view, the haughty official who politely denies a just request without a hearing has broken no rule, while the petitioner who answers in anger has."
+        },
+        {
+          "id": "s5",
+          "text": "The skeptics have described a real abuse."
+        },
+        {
+          "id": "s6",
+          "text": "It does not follow, however, that civility itself is at fault."
+        },
+        {
+          "id": "s7",
+          "text": "To denigrate opponents, or to treat them as incorrigible and therefore not worth addressing, is to give up the assumption that makes protest intelligible, namely that people who are wrong can be brought to see that they are."
+        },
+        {
+          "id": "s8",
+          "text": "What the example of the official reveals is that politeness and civility are different things."
+        },
+        {
+          "id": "s9",
+          "text": "Politeness governs the manner of an exchange; civility, properly understood, includes an obligation to listen, and by that standard it is the official, and not the petitioner, who has failed."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "decorous",
+          "form": "decorous",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "polite and proper",
+          "clue": "Sentence 1 speaks of \"good manners\", and the sentence contrasts this speech with a raised voice."
+        },
+        {
+          "word": "restive",
+          "form": "restive",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "impatient and hard to control",
+          "clue": "This minority \"raises its voice\" and has a complaint."
+        },
+        {
+          "word": "haughty",
+          "form": "haughty",
+          "sentence": "s4",
+          "partOfSpeech": "adjective",
+          "meaning": "proud, as if better than other people",
+          "clue": "The official denies \"a just request without a hearing\"."
+        },
+        {
+          "word": "denigrate",
+          "form": "denigrate",
+          "sentence": "s7",
+          "partOfSpeech": "verb",
+          "meaning": "to say unfair, bad things about someone",
+          "clue": "It is parallel to the treatment of opponents as \"not worth addressing\"."
+        },
+        {
+          "word": "incorrigible",
+          "form": "incorrigible",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "impossible to correct",
+          "clue": "It is the opposite of the belief that people who are wrong \"can be brought to see that they are\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p08-q1",
+          "format": "single",
+          "skill": "Argument structure",
+          "difficulty": "Medium",
+          "prompt": "Which of the following best describes the author's response to the skeptics?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The author accepts their example but draws a different conclusion from it."
+            },
+            {
+              "id": "b",
+              "text": "The author argues that they have misjudged who sets the standards of polite speech.",
+              "why": "The author never disputes the claim about who sets the standards."
+            },
+            {
+              "id": "c",
+              "text": "The author agrees that people with just complaints should abandon civility.",
+              "why": "Sentence 6 says that civility itself is not at fault."
+            },
+            {
+              "id": "d",
+              "text": "The author rejects their example as unrepresentative of public debate.",
+              "why": "Sentence 5 says that the skeptics \"have described a real abuse\"."
+            },
+            {
+              "id": "e",
+              "text": "The author shows that their reasoning depends on facts that cannot be established.",
+              "why": "The author questions their conclusion (\"It does not follow\"), not their facts."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "The author grants the abuse in sentence 5, denies the conclusion in sentence 6, and uses the same official in sentences 8 and 9 to separate politeness from civility.",
+          "evidence": [
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "id": "common-1-p08-q2",
+          "format": "single",
+          "skill": "Explicit information",
+          "difficulty": "Medium",
+          "prompt": "According to the author, the official in the example has failed by",
+          "options": [
+            {
+              "id": "a",
+              "text": "placing the justice of the request above the manner in which it was made",
+              "why": "This reverses the fault. The official denies a request that is just."
+            },
+            {
+              "id": "b",
+              "text": "demanding from the petitioner a politeness that the official does not practice",
+              "why": "The official is polite, so the official does practice it."
+            },
+            {
+              "id": "c",
+              "text": "concealing anger at the petitioner beneath a polite manner",
+              "why": "The petitioner is angry. The passage does not say that the official is."
+            },
+            {
+              "id": "d",
+              "text": "treating politeness and civility as though they were different things",
+              "why": "The author makes this distinction and approves of it."
+            },
+            {
+              "id": "e",
+              "text": "observing good manners while refusing to hear the petitioner"
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "The last sentence says that civility includes \"an obligation to listen\". Sentence 4 says that the official denied the request politely but \"without a hearing\".",
+          "evidence": [
+            "s4",
+            "s9"
+          ]
+        },
+        {
+          "id": "common-1-p08-q3",
+          "format": "multiple",
+          "skill": "Application of an argument",
+          "difficulty": "Hard",
+          "prompt": "Which of the following people would the author be likely to regard as failing in civility? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "A speaker who courteously declines to hear any reply",
+              "why": "This speaker is polite but does not listen, as the official does not."
+            },
+            {
+              "id": "b",
+              "text": "A writer who dismisses opponents as beyond the reach of argument",
+              "why": "Sentence 7 criticizes the treatment of opponents as people who cannot be corrected."
+            },
+            {
+              "id": "c",
+              "text": "A protester who presents a complaint angrily and then attends to the answer",
+              "why": "This person listens. For the author, an angry manner is a matter of politeness, and the petitioner did not fail in civility."
+            }
+          ],
+          "correct": [
+            "a",
+            "b"
+          ],
+          "explanation": "Use the author's test and not the everyday meaning. Civility needs a readiness to listen and the belief that other people can be persuaded. Tone alone does not decide the matter.",
+          "evidence": [
+            "s7",
+            "s9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p09",
+      "title": "Two Plans for an Island",
+      "topic": "Environmental science",
+      "subject": "Conservation on islands",
+      "difficulty": "Easy",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Rats that reach remote islands aboard ships are pernicious guests, eating, year after year and often unnoticed, the eggs and chicks of seabirds that evolved without such predators."
+        },
+        {
+          "id": "s2",
+          "text": "Conservationists can respond in two ways."
+        },
+        {
+          "id": "s3",
+          "text": "They can control the rats, keeping their numbers low; the yearly cost is modest, but the work can never stop, because the survivors breed quickly."
+        },
+        {
+          "id": "s4",
+          "text": "Or they can try to eradicate the rats in a single campaign, which demands a large sum at once and fails if even a few breeding animals survive."
+        },
+        {
+          "id": "s5",
+          "text": "Which plan is more economical depends chiefly on the island."
+        },
+        {
+          "id": "s6",
+          "text": "Where ships are rare and every part of the land can be reached, eradication may well cost less in the long run, since the expense largely ends with the last rat."
+        },
+        {
+          "id": "s7",
+          "text": "Where a busy harbor brings new arrivals, the birds' implacable enemy may soon return, and control may be the wiser plan."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "pernicious",
+          "form": "pernicious",
+          "sentence": "s1",
+          "partOfSpeech": "adjective",
+          "meaning": "very harmful in a slow way that is hard to notice",
+          "clue": "\"Year after year and often unnoticed\" describes this kind of harm."
+        },
+        {
+          "word": "eradicate",
+          "form": "eradicate",
+          "sentence": "s4",
+          "partOfSpeech": "verb",
+          "meaning": "to remove completely",
+          "clue": "It fails \"if even a few breeding animals survive\"."
+        },
+        {
+          "word": "economical",
+          "form": "economical",
+          "sentence": "s5",
+          "partOfSpeech": "adjective",
+          "meaning": "giving good value for the cost",
+          "clue": "The next sentence compares the plans by what they \"cost less in the long run\".",
+          "otherMeaning": "using few words"
+        },
+        {
+          "word": "implacable",
+          "form": "implacable",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "impossible to calm or make less hostile",
+          "clue": "It describes an \"enemy\" that returns to attack the birds again.",
+          "otherMeaning": "impossible to stop or change"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p09-q1",
+          "format": "single",
+          "skill": "Application of an argument",
+          "difficulty": "Easy",
+          "prompt": "The passage suggests that eradication would be most advisable on",
+          "options": [
+            {
+              "id": "a",
+              "text": "an island where new traps must be set after each cargo ship arrives",
+              "why": "The ships bring new rats, so the rats return after the campaign."
+            },
+            {
+              "id": "b",
+              "text": "an island whose cliffs shelter rats that no one can reach",
+              "why": "Eradication fails if a few breeding animals survive in the cliffs."
+            },
+            {
+              "id": "c",
+              "text": "a small, open island that ships seldom visit"
+            },
+            {
+              "id": "d",
+              "text": "an island whose seabirds have long lived beside similar predators",
+              "why": "The danger is for birds that evolved without such predators, so the need is smaller here."
+            },
+            {
+              "id": "e",
+              "text": "an island that has a busy harbor and a large conservation budget",
+              "why": "Money does not solve the problem, because new rats arrive in the harbor."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "Sentence 6 gives two conditions: ships are rare, and people can reach every part of the land. The correct choice meets both.",
+          "evidence": [
+            "s4",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p09-q2",
+          "format": "single",
+          "skill": "Vocabulary in context",
+          "difficulty": "Easy",
+          "prompt": "In the context in which it appears, \"economical\" most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "scientific",
+              "why": "The sentences that follow compare costs, not methods of research."
+            },
+            {
+              "id": "b",
+              "text": "profitable",
+              "why": "A plan can save money, but neither plan earns money."
+            },
+            {
+              "id": "c",
+              "text": "cost-effective"
+            },
+            {
+              "id": "d",
+              "text": "concise",
+              "why": "This is a meaning for speech or writing, not for a plan with a cost."
+            },
+            {
+              "id": "e",
+              "text": "inexpensive at first",
+              "why": "Control costs less at first, but the author compares the cost \"in the long run\"."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "Sentences 6 and 7 explain the word. They ask which plan gives the best result for the money over time, and that is what \"cost-effective\" means.",
+          "evidence": [
+            "s5",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p09-q3",
+          "format": "sentence",
+          "skill": "Argument structure",
+          "difficulty": "Medium",
+          "prompt": "Select the sentence that states the general principle that the author then applies to two kinds of island.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence describes the problem."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence says only that two plans exist."
+            },
+            {
+              "id": "s3",
+              "why": "This sentence describes the first plan."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence describes the second plan."
+            },
+            {
+              "id": "s6",
+              "why": "This sentence applies the principle to an island with few ships."
+            },
+            {
+              "id": "s7",
+              "why": "This sentence applies the principle to an island with a busy harbor."
+            }
+          ],
+          "correct": [
+            "s5"
+          ],
+          "explanation": "Sentence 5 says that the choice \"depends chiefly on the island\". Sentences 6 and 7 both begin with \"Where\" and apply this principle to one kind of island each.",
+          "evidence": [
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p10",
+      "title": "Measuring a Sanction",
+      "topic": "Economics and public policy",
+      "subject": "International relations",
+      "difficulty": "Hard",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Economic sanctions are usually judged by a single question: did the government at which they were aimed change its policy?"
+        },
+        {
+          "id": "s2",
+          "text": "By that measure they often disappoint, and critics have concluded that pressure from abroad merely galvanizes support for intransigent leaders, who can blame every shortage on a foreign enemy."
+        },
+        {
+          "id": "s3",
+          "text": "Defenders reply that the measure is unfairly narrow."
+        },
+        {
+          "id": "s4",
+          "text": "A sanction may be intended to deter other states, to limit the resources available for a war, or to satisfy citizens at home that something has been done; a policy that fails to move an implacable opponent may succeed at any of these."
+        },
+        {
+          "id": "s5",
+          "text": "The reply has force, but it proves too much."
+        },
+        {
+          "id": "s6",
+          "text": "If every outcome short of surrender can be counted as the achievement of some further aim, then no outcome will ever count as failure, and a claim of success that nothing could refute is inimical to honest assessment."
+        },
+        {
+          "id": "s7",
+          "text": "The remedy is not to return to the single question but to require that the purposes of a measure be stated when it is imposed, while conditions are still propitious for candor because no result yet needs an excuse."
+        },
+        {
+          "id": "s8",
+          "text": "Governments will not welcome such a rule, for the vagueness that frustrates the scholar is frequently a convenience to the minister."
+        },
+        {
+          "id": "s9",
+          "text": "That reluctance is itself an argument for the rule."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sanction",
+          "form": "sanctions",
+          "sentence": "s1",
+          "partOfSpeech": "noun",
+          "meaning": "penalties that one country puts on another",
+          "clue": "They are \"economic\" and are \"aimed\" at a government.",
+          "otherMeaning": "official approval"
+        },
+        {
+          "word": "galvanize",
+          "form": "galvanizes",
+          "sentence": "s2",
+          "partOfSpeech": "verb",
+          "meaning": "stirs people into strong support",
+          "clue": "Foreign pressure causes it, and it increases support for the leaders.",
+          "otherMeaning": "to coat iron or steel with zinc"
+        },
+        {
+          "word": "intransigent",
+          "form": "intransigent",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "refusing to compromise",
+          "clue": "The policy of these leaders does not change under pressure."
+        },
+        {
+          "word": "sanction",
+          "form": "sanction",
+          "sentence": "s4",
+          "partOfSpeech": "noun",
+          "meaning": "a penalty that one country puts on another",
+          "clue": "The aims in the sentence, such as \"to deter\", are aims of a penalty.",
+          "otherMeaning": "official approval"
+        },
+        {
+          "word": "deter",
+          "form": "deter",
+          "sentence": "s4",
+          "partOfSpeech": "verb",
+          "meaning": "to stop someone from an action by making them afraid",
+          "clue": "The object is \"other states\", which see the penalty and can change their plans."
+        },
+        {
+          "word": "resource",
+          "form": "resources",
+          "sentence": "s4",
+          "partOfSpeech": "noun",
+          "meaning": "useful things such as money and materials",
+          "clue": "They are \"available for a war\"."
+        },
+        {
+          "word": "implacable",
+          "form": "implacable",
+          "sentence": "s4",
+          "partOfSpeech": "adjective",
+          "meaning": "impossible to calm or to persuade",
+          "clue": "The policy \"fails to move\" this opponent."
+        },
+        {
+          "word": "refute",
+          "form": "refute",
+          "sentence": "s6",
+          "partOfSpeech": "verb",
+          "meaning": "to prove that something is wrong",
+          "clue": "If nothing counts as failure, nothing can show that the claim is wrong."
+        },
+        {
+          "word": "inimical",
+          "form": "inimical",
+          "sentence": "s6",
+          "partOfSpeech": "adjective",
+          "meaning": "harmful",
+          "clue": "The pattern is \"inimical to\", and a claim that nothing can refute harms honest study.",
+          "otherMeaning": "hostile and unfriendly"
+        },
+        {
+          "word": "propitious",
+          "form": "propitious",
+          "sentence": "s7",
+          "partOfSpeech": "adjective",
+          "meaning": "favorable, likely to give a good result",
+          "clue": "The reason follows: \"no result yet needs an excuse\", so it is easier to be honest."
+        },
+        {
+          "word": "frustrate",
+          "form": "frustrates",
+          "sentence": "s8",
+          "partOfSpeech": "verb",
+          "meaning": "annoys, and stops a person from reaching an aim",
+          "clue": "The sentence contrasts it with \"a convenience\".",
+          "otherMeaning": "to stop a plan from succeeding"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p10-q1",
+          "format": "single",
+          "skill": "Argument structure",
+          "difficulty": "Hard",
+          "prompt": "Which of the following best describes the organization of the passage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A common belief is stated, examples that confirm it are given, and apparent exceptions are explained.",
+              "why": "The passage challenges the common test. It does not confirm it."
+            },
+            {
+              "id": "b",
+              "text": "A policy is described, its repeated failures are listed, and its abandonment is recommended.",
+              "why": "The author does not recommend that governments stop the use of sanctions."
+            },
+            {
+              "id": "c",
+              "text": "A question is raised, several answers are considered, and the question is declared impossible to settle.",
+              "why": "Sentence 7 offers a remedy, so the author thinks that progress is possible."
+            },
+            {
+              "id": "d",
+              "text": "Two views are contrasted, the first is defended, and the second is shown to rest on false evidence.",
+              "why": "The author returns to neither view, and does not say that any evidence is false."
+            },
+            {
+              "id": "e",
+              "text": "A criterion is questioned, a flaw in the alternative is shown, and a remedy is proposed."
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "Sentences 1 to 4 question the single test. Sentences 5 and 6 show a weakness in the reply. Sentence 7 proposes a rule that avoids both problems.",
+          "evidence": [
+            "s3",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p10-q2",
+          "format": "sentence",
+          "skill": "Logical relationship",
+          "difficulty": "Hard",
+          "prompt": "Select the sentence that identifies an undesirable logical consequence of the defenders' position.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence states the usual test for sanctions."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence gives the critics' view of a practical effect of sanctions."
+            },
+            {
+              "id": "s3",
+              "why": "This sentence states the defenders' reply."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence gives reasons in favor of the defenders."
+            },
+            {
+              "id": "s5",
+              "why": "This sentence says that the reply goes too far, but it does not say how."
+            },
+            {
+              "id": "s7",
+              "why": "This sentence proposes a remedy."
+            },
+            {
+              "id": "s8",
+              "why": "This sentence predicts the reaction of governments."
+            },
+            {
+              "id": "s9",
+              "why": "This sentence uses that reaction as support for the rule."
+            }
+          ],
+          "correct": [
+            "s6"
+          ],
+          "explanation": "Sentence 6 has the form \"If..., then...\". It follows the defenders' view to its result: nothing counts as failure. Sentence 5 only announces that there is a problem.",
+          "evidence": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "id": "common-1-p10-q3",
+          "format": "multiple",
+          "skill": "Inference",
+          "difficulty": "Medium",
+          "prompt": "The author of the passage would be likely to agree with which of the following statements? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The aims of a sanction should be declared before its results are known.",
+              "why": "Sentence 7 asks governments to state the purposes when they impose the measure."
+            },
+            {
+              "id": "b",
+              "text": "Governments leave their aims vague chiefly because they have not decided what those aims are.",
+              "why": "Sentence 8 gives a different reason: the vagueness is a convenience to the minister."
+            },
+            {
+              "id": "c",
+              "text": "It is a mistake to judge sanctions only by whether the target government changes its policy.",
+              "why": "The author says that the defenders' reply \"has force\" and that the remedy is not a return to the single question."
+            }
+          ],
+          "correct": [
+            "a",
+            "c"
+          ],
+          "explanation": "Separate the author's own statements from the views of the critics and the defenders. Sentences 5 and 7 reject the single test, and sentence 7 supports an early statement of aims. Sentence 8 gives the real reason for vague aims.",
+          "evidence": [
+            "s5",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "id": "common-1-p10-q4",
+          "format": "single",
+          "skill": "Application of an argument",
+          "difficulty": "Hard",
+          "prompt": "Which of the following is most similar to the practice that the author warns against in the sixth sentence?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A company states three goals for a product before its release and later reports that it met only one of them.",
+              "why": "This is the practice that the author recommends: goals first, and then an honest report."
+            },
+            {
+              "id": "b",
+              "text": "A physician who sees no improvement in a patient increases the dose of the same medicine.",
+              "why": "The physician accepts that the treatment did not work yet."
+            },
+            {
+              "id": "c",
+              "text": "A city that fails to reduce traffic by building one road builds a second road beside it.",
+              "why": "The city repeats a method. It does not change the aim to claim success."
+            },
+            {
+              "id": "d",
+              "text": "A school whose program fails to raise test scores says that its real aim was confidence."
+            },
+            {
+              "id": "e",
+              "text": "A scientist repeats an experiment because its first result contradicted a well-tested theory.",
+              "why": "The scientist tests a result again and does not invent a new purpose for the experiment."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "The author warns against a new aim that appears after the result and turns failure into success. Look for the same pattern in a different subject.",
+          "evidence": [
+            "s6",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p11",
+      "title": "The Severe Teacher",
+      "topic": "Education and human behavior",
+      "subject": "Teaching in the arts",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "It is an old belief in the arts that talent must be hardened by severity, and many performers recall an exacting instructor whose acerbic remarks, they say, made them what they are."
+        },
+        {
+          "id": "s2",
+          "text": "The testimony may be sincere, but it comes from a selected group."
+        },
+        {
+          "id": "s3",
+          "text": "Those who were chastised until they gave up are seldom invited to describe their training."
+        },
+        {
+          "id": "s4",
+          "text": "Nor can the performers easily tell which part of it helped them, for high standards and harsh words often arrived together, and gratitude for the first is readily extended to the second."
+        },
+        {
+          "id": "s5",
+          "text": "The two are separable."
+        },
+        {
+          "id": "s6",
+          "text": "A teacher may decline to praise a careless performance, and may ask for the piece again and again, without implying that the student is incorrigible; indeed, to demand more usually shows confidence that more can be given."
+        },
+        {
+          "id": "s7",
+          "text": "What produces apathy is often not criticism but the suspicion that the critic has already reached a final judgment."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "exacting",
+          "form": "exacting",
+          "sentence": "s1",
+          "partOfSpeech": "adjective",
+          "meaning": "asking for a very high standard",
+          "clue": "The passage later speaks of \"high standards\" and of a teacher who asks \"again and again\"."
+        },
+        {
+          "word": "acerbic",
+          "form": "acerbic",
+          "sentence": "s1",
+          "partOfSpeech": "adjective",
+          "meaning": "sharp and critical",
+          "clue": "It describes remarks that sentence 4 calls \"harsh words\".",
+          "otherMeaning": "sour or bitter in taste"
+        },
+        {
+          "word": "chastise",
+          "form": "chastised",
+          "sentence": "s3",
+          "partOfSpeech": "verb",
+          "meaning": "criticized severely",
+          "clue": "The result is that the students \"gave up\"."
+        },
+        {
+          "word": "incorrigible",
+          "form": "incorrigible",
+          "sentence": "s6",
+          "partOfSpeech": "adjective",
+          "meaning": "impossible to improve",
+          "clue": "The sentence contrasts it with \"confidence that more can be given\"."
+        },
+        {
+          "word": "apathy",
+          "form": "apathy",
+          "sentence": "s7",
+          "partOfSpeech": "noun",
+          "meaning": "a lack of interest or effort",
+          "clue": "It follows when a student suspects that the critic \"has already reached a final judgment\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p11-q1",
+          "format": "sentence",
+          "skill": "Function of a sentence",
+          "difficulty": "Medium",
+          "prompt": "Select the sentence that supports a doubt about the performers' testimony by referring to people whose accounts are missing.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence presents the testimony and does not doubt it."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence states the doubt, but it does not describe the missing people."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence gives a different doubt, about what the performers themselves can know."
+            },
+            {
+              "id": "s5",
+              "why": "This sentence separates high standards from harsh words."
+            },
+            {
+              "id": "s6",
+              "why": "This sentence describes a teacher who is demanding but not harsh."
+            },
+            {
+              "id": "s7",
+              "why": "This sentence is about the cause of apathy."
+            }
+          ],
+          "correct": [
+            "s3"
+          ],
+          "explanation": "Sentence 2 says that the group is selected. Sentence 3 supports this with the people who gave up and who are seldom asked. A group without them gives a one-sided picture.",
+          "evidence": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "id": "common-1-p11-q2",
+          "format": "single",
+          "skill": "Inference",
+          "difficulty": "Medium",
+          "prompt": "The passage suggests which of the following about performers who praise severe instructors?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They may thank harsh words for the benefits of high standards."
+            },
+            {
+              "id": "b",
+              "text": "They were more talented than the students who gave up.",
+              "why": "The passage does not compare the talent of the two groups."
+            },
+            {
+              "id": "c",
+              "text": "They are usually insincere when they describe their training.",
+              "why": "Sentence 2 says that the testimony may be sincere."
+            },
+            {
+              "id": "d",
+              "text": "They seldom recall the demands that their instructors made on them.",
+              "why": "Sentence 1 says that they recall an instructor who was demanding."
+            },
+            {
+              "id": "e",
+              "text": "They would have achieved more under gentler instructors.",
+              "why": "The author says that harsh words are not necessary. The author does not say that these performers lost something."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "Sentence 4 says that standards and harsh words arrived together, and that \"gratitude for the first is readily extended to the second\". The performers can thus thank the wrong cause.",
+          "evidence": [
+            "s4"
+          ]
+        },
+        {
+          "id": "common-1-p11-q3",
+          "format": "single",
+          "skill": "Strengthening or weakening",
+          "difficulty": "Hard",
+          "prompt": "Which of the following, if true, would most weaken the claim made in the final sentence?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Teachers who have reached a final judgment of a student's ability seldom tell the student directly that they have done so.",
+              "why": "The claim needs only a suspicion in the student. A direct statement is not necessary."
+            },
+            {
+              "id": "b",
+              "text": "Criticized students lose interest equally often whether they trust or doubt the critic's faith in them."
+            },
+            {
+              "id": "c",
+              "text": "Students who expect to improve practice longer than students who do not.",
+              "why": "This agrees with the claim, because hope of improvement supports effort."
+            },
+            {
+              "id": "d",
+              "text": "Performers who had gentle instructors mention them less often in interviews.",
+              "why": "This is about what performers say, not about what causes a loss of interest."
+            },
+            {
+              "id": "e",
+              "text": "Some students who are criticized gently believe that they have been criticized harshly.",
+              "why": "The claim is about a final judgment, not about how harsh the words seem."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "The claim says that the suspicion of a final judgment, and not the criticism, causes the loss of interest. If the loss is the same without that suspicion, the suspicion is not the cause.",
+          "evidence": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p12",
+      "title": "Two Findings About Stray Thoughts",
+      "topic": "Psychology and cognitive science",
+      "subject": "Attention",
+      "difficulty": "Medium",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Research on mind wandering has produced two bodies of findings that are hard to hold together."
+        },
+        {
+          "id": "s2",
+          "text": "In one, people whose thoughts stray while they read or drive understand less and react more slowly, so that wandering looks superfluous at best, a leak in an otherwise economical system."
+        },
+        {
+          "id": "s3",
+          "text": "In the other, the content of stray thoughts proves far from frivolous: much of it concerns the future, including plans that are still amorphous and obligations not yet met."
+        },
+        {
+          "id": "s4",
+          "text": "One response is to rank the findings, treating the costs as real and the benefits as an accident."
+        },
+        {
+          "id": "s5",
+          "text": "Another is to say that the two sets of studies answer different questions, the first asking what wandering does to the present task, the second what it does for a person who will face other tasks tomorrow."
+        },
+        {
+          "id": "s6",
+          "text": "On this interpretation, whether an hour of languid inattention has been wasted cannot be settled by looking at that hour alone."
+        },
+        {
+          "id": "s7",
+          "text": "The interpretation is attractive, though it has a cost of its own, for a benefit that may arrive at any later time is difficult to measure and easy to assume."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "superfluous",
+          "form": "superfluous",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "not needed",
+          "clue": "The sentence compares it to \"a leak\", which is a loss without a use."
+        },
+        {
+          "word": "economical",
+          "form": "economical",
+          "sentence": "s2",
+          "partOfSpeech": "adjective",
+          "meaning": "using no more of something than is needed",
+          "clue": "\"A leak\" is the opposite of what such a system does.",
+          "otherMeaning": "giving good value for the cost"
+        },
+        {
+          "word": "frivolous",
+          "form": "frivolous",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "silly and not important",
+          "clue": "\"Far from\" shows the contrast with serious subjects such as plans and obligations.",
+          "otherMeaning": "of a lawsuit: without a sound basis"
+        },
+        {
+          "word": "amorphous",
+          "form": "amorphous",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "without a clear form",
+          "clue": "It describes plans, and \"still\" shows that they are not complete.",
+          "otherMeaning": "of a solid: without a crystal structure"
+        },
+        {
+          "word": "languid",
+          "form": "languid",
+          "sentence": "s6",
+          "partOfSpeech": "adjective",
+          "meaning": "slow and relaxed, with little energy",
+          "clue": "It describes an hour of \"inattention\" that seems \"wasted\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p12-q1",
+          "format": "single",
+          "skill": "Logical relationship",
+          "difficulty": "Hard",
+          "prompt": "The second response to the findings differs from the first in that the second",
+          "options": [
+            {
+              "id": "a",
+              "text": "rejects the evidence that stray thoughts harm performance",
+              "why": "The second response accepts these studies. It says that they answer a different question."
+            },
+            {
+              "id": "b",
+              "text": "relies on studies of reading rather than on studies of driving",
+              "why": "Both activities belong to the same body of findings."
+            },
+            {
+              "id": "c",
+              "text": "concludes that attention to the present task has little value",
+              "why": "The second response adds a question about the future. It does not reject the present task."
+            },
+            {
+              "id": "d",
+              "text": "regards the benefits of wandering as more certain than its costs",
+              "why": "The last sentence says that the benefits are difficult to measure."
+            },
+            {
+              "id": "e",
+              "text": "denies that the two bodies of findings truly conflict"
+            }
+          ],
+          "correct": [
+            "e"
+          ],
+          "explanation": "The first response keeps the conflict and ranks the findings. The second says that the studies \"answer different questions\", and two answers to different questions do not contradict each other.",
+          "evidence": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "id": "common-1-p12-q2",
+          "format": "multiple",
+          "skill": "Explicit information",
+          "difficulty": "Medium",
+          "prompt": "Which of the following statements is supported by the passage? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The later benefits of mind wandering have been measured more exactly than its costs.",
+              "why": "The last sentence says that a later benefit is difficult to measure."
+            },
+            {
+              "id": "b",
+              "text": "Stray thoughts are concerned mainly with events that have already happened.",
+              "why": "Sentence 3 says that much of the content concerns the future."
+            },
+            {
+              "id": "c",
+              "text": "Mind wandering can reduce how much a reader understands.",
+              "why": "Sentence 2 says that people whose thoughts stray while they read understand less."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "Only one choice is correct here. The other two reverse a statement in the passage.",
+          "evidence": [
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p12-q3",
+          "format": "single",
+          "skill": "Function of a sentence",
+          "difficulty": "Medium",
+          "prompt": "The final sentence serves primarily to",
+          "options": [
+            {
+              "id": "a",
+              "text": "raise a difficulty with a position that the author finds appealing"
+            },
+            {
+              "id": "b",
+              "text": "explain why the benefits of mind wandering take so long to appear",
+              "why": "The sentence says that a later benefit is hard to measure. It does not explain the delay."
+            },
+            {
+              "id": "c",
+              "text": "show that the first response to the findings was correct after all",
+              "why": "The author names a problem of the second response, but does not return to the first."
+            },
+            {
+              "id": "d",
+              "text": "introduce a third body of findings that the author prefers to the others",
+              "why": "The sentence is about how to interpret the two bodies of findings. It adds no new findings."
+            },
+            {
+              "id": "e",
+              "text": "reject a position that the author described with approval earlier",
+              "why": "This is too strong. The author still calls the interpretation attractive."
+            }
+          ],
+          "correct": [
+            "a"
+          ],
+          "explanation": "\"Attractive\" shows approval, and \"though it has a cost of its own\" adds a limit. The correct choice must include both.",
+          "evidence": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-1-p13",
+      "title": "The Uses of a Purchased Post",
+      "topic": "Political thought",
+      "subject": "French institutions before 1789",
+      "difficulty": "Hard",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In France before the Revolution, many judicial and administrative posts could be bought, sold, and left to one's heirs, an arrangement that the crown not only tolerated but sanctioned, since it drew revenue from the trade."
+        },
+        {
+          "id": "s2",
+          "text": "To modern readers the phrase \"venality of office\" announces its own verdict."
+        },
+        {
+          "id": "s3",
+          "text": "It is difficult to imagine a practice more ignoble than the purchase of the power to judge, or one more pernicious in its effect on public trust."
+        },
+        {
+          "id": "s4",
+          "text": "Yet Montesquieu, who had himself inherited such a post and later sold it, defended the practice in monarchies, and historians have pointed to one advantage that it had: a magistrate who owned his post could not easily be dismissed from it."
+        },
+        {
+          "id": "s5",
+          "text": "Because the crown could not replace such men at will without buying them out, the high courts were able to resist royal edicts with a stubbornness that a body of mere appointees could hardly have sustained."
+        },
+        {
+          "id": "s6",
+          "text": "The magistrates were hardly disinterested."
+        },
+        {
+          "id": "s7",
+          "text": "They defended their own privileges at least as warmly as they defended the law, and an independence that must be purchased is available only to those who can pay for it."
+        },
+        {
+          "id": "s8",
+          "text": "The case suggests that the motives that create an institution are a poor guide to its functions."
+        },
+        {
+          "id": "s9",
+          "text": "A trade contrived to fill the treasury could also, without anyone's having intended it, set a limit to the power of the king who profited by it."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sanction",
+          "form": "sanctioned",
+          "sentence": "s1",
+          "partOfSpeech": "verb",
+          "meaning": "gave official approval to",
+          "clue": "\"Not only tolerated but\" needs a word stronger than \"tolerated\", and the crown earned money from the trade.",
+          "otherMeaning": "to punish a person or country with a penalty"
+        },
+        {
+          "word": "venality",
+          "form": "venality",
+          "sentence": "s2",
+          "partOfSpeech": "noun",
+          "meaning": "the sale of public posts, which suggests corruption",
+          "clue": "Sentence 1 describes posts that people buy and sell.",
+          "otherMeaning": "readiness to take bribes"
+        },
+        {
+          "word": "ignoble",
+          "form": "ignoble",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "shameful, not honorable",
+          "clue": "It describes \"the purchase of the power to judge\" and continues the negative \"verdict\".",
+          "otherMeaning": "of low birth (an old use)"
+        },
+        {
+          "word": "pernicious",
+          "form": "pernicious",
+          "sentence": "s3",
+          "partOfSpeech": "adjective",
+          "meaning": "very harmful",
+          "clue": "It describes a bad effect \"on public trust\"."
+        },
+        {
+          "word": "disinterested",
+          "form": "disinterested",
+          "sentence": "s6",
+          "partOfSpeech": "adjective",
+          "meaning": "fair because one has nothing to gain",
+          "clue": "The next sentence shows the opposite: they defended \"their own privileges\"."
+        },
+        {
+          "word": "contrive",
+          "form": "contrived",
+          "sentence": "s9",
+          "partOfSpeech": "verb",
+          "meaning": "planned in a clever way",
+          "clue": "The phrase \"to fill the treasury\" gives the purpose of the plan.",
+          "otherMeaning": "adjective (\"contrived\"): artificial"
+        }
+      ],
+      "questions": [
+        {
+          "id": "common-1-p13-q1",
+          "format": "single",
+          "skill": "Main idea",
+          "difficulty": "Hard",
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Historians have exaggerated the willingness of French magistrates to resist the crown.",
+              "why": "The author accepts that the courts resisted, and does not criticize the historians."
+            },
+            {
+              "id": "b",
+              "text": "An institution may come to serve a purpose that its creators did not intend."
+            },
+            {
+              "id": "c",
+              "text": "The French crown lost its authority because it failed to regulate the sale of posts.",
+              "why": "The passage describes a limit on the power of the king. It does not describe a loss of authority through bad regulation."
+            },
+            {
+              "id": "d",
+              "text": "The independence of courts is best secured when judges have a financial interest in their posts.",
+              "why": "This turns an accidental effect into advice. The author also says that such independence is only for those who can pay."
+            },
+            {
+              "id": "e",
+              "text": "Practices that seem corrupt to modern readers were usually beneficial in their own time.",
+              "why": "This is too broad. The author discusses one practice and does not say \"usually\"."
+            }
+          ],
+          "correct": [
+            "b"
+          ],
+          "explanation": "Sentence 8 moves from the French case to a general claim, and sentence 9 applies it: a trade that was made to raise money also limited the king. The main idea must include the gap between purpose and effect.",
+          "evidence": [
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "id": "common-1-p13-q2",
+          "format": "sentence",
+          "skill": "Argument structure",
+          "difficulty": "Medium",
+          "prompt": "Select the sentence that points to a limitation on who could benefit from the independence the author describes.",
+          "options": [
+            {
+              "id": "s1",
+              "why": "This sentence describes the trade in posts, before the author mentions independence."
+            },
+            {
+              "id": "s2",
+              "why": "This sentence describes the reaction of modern readers."
+            },
+            {
+              "id": "s3",
+              "why": "This sentence gives the usual criticism of the practice."
+            },
+            {
+              "id": "s4",
+              "why": "This sentence introduces the security of the magistrates and sets no limit on it."
+            },
+            {
+              "id": "s5",
+              "why": "This sentence explains the benefit, not its limit."
+            },
+            {
+              "id": "s6",
+              "why": "This sentence is about the motives of the magistrates. It does not say who was able to benefit."
+            },
+            {
+              "id": "s8",
+              "why": "This sentence gives a general conclusion about institutions."
+            },
+            {
+              "id": "s9",
+              "why": "This sentence is about the limit on the king's power."
+            }
+          ],
+          "correct": [
+            "s7"
+          ],
+          "explanation": "The second half of sentence 7 says that independence that a person must buy \"is available only to those who can pay for it\". That is a limit on who can benefit.",
+          "evidence": [
+            "s7"
+          ]
+        },
+        {
+          "id": "common-1-p13-q3",
+          "format": "single",
+          "skill": "Vocabulary in context",
+          "difficulty": "Medium",
+          "prompt": "In the context in which it appears, \"sanctioned\" most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "concealed",
+              "why": "Nothing in the passage says that the trade was secret."
+            },
+            {
+              "id": "b",
+              "text": "overlooked",
+              "why": "This is weaker than \"tolerated\", but \"not only tolerated but\" needs a stronger word."
+            },
+            {
+              "id": "c",
+              "text": "penalized",
+              "why": "The word can have this meaning, but the crown earned money from the trade and had no reason to punish it."
+            },
+            {
+              "id": "d",
+              "text": "authorized"
+            },
+            {
+              "id": "e",
+              "text": "restricted",
+              "why": "The crown profited from the trade, so a limit does not fit the reason in the sentence."
+            }
+          ],
+          "correct": [
+            "d"
+          ],
+          "explanation": "\"Not only tolerated but\" shows that the missing idea is stronger than \"tolerated\" and goes in the same direction. The reason, \"since it drew revenue\", supports official approval.",
+          "evidence": [
+            "s1"
+          ]
+        },
+        {
+          "id": "common-1-p13-q4",
+          "format": "single",
+          "skill": "Function of a detail",
+          "difficulty": "Hard",
+          "prompt": "The author's remark that Montesquieu \"had himself inherited such a post and later sold it\" serves primarily to",
+          "options": [
+            {
+              "id": "a",
+              "text": "prove that Montesquieu's defense of the practice was insincere",
+              "why": "This is too strong. A connection can suggest bias, but it does not prove that he was insincere."
+            },
+            {
+              "id": "b",
+              "text": "show that owners commonly gave up their posts when they came to disapprove of the system",
+              "why": "He defended the system, and the passage does not say why he sold the post."
+            },
+            {
+              "id": "c",
+              "text": "indicate that a defender of the practice had a personal connection with it"
+            },
+            {
+              "id": "d",
+              "text": "explain why later historians declined to accept his account of monarchy",
+              "why": "The historians in sentence 4 add support to the defense. They do not reject it."
+            },
+            {
+              "id": "e",
+              "text": "demonstrate that magistrates valued revenue more highly than influence",
+              "why": "One sale does not show what magistrates in general valued."
+            }
+          ],
+          "correct": [
+            "c"
+          ],
+          "explanation": "The remark interrupts the sentence to give a fact about the speaker. It tells the reader that he had an interest in the subject, and sentence 6 later returns to the idea of interest. The remark goes no further than that.",
+          "evidence": [
+            "s4",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ]
+}
