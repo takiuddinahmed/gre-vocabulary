@@ -4,6 +4,8 @@
   "main": "src/index.tsx",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public" },
+  // Each deploy connects this address. The domain must be active in the same Cloudflare account.
+  "routes": [{ "pattern": "gre-vocab.takiuddin.me", "custom_domain": true }],
   // Wrangler runs this before "dev" and "deploy", and again after a change in these folders.
   "build": { "command": "npm run build", "watch_dir": ["src", "data"] }
 }
